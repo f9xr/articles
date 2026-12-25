@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Backlinks in 2026: White Hat Wins, Black Hat Burns
+title: "Backlinks in 2026: White Hat Wins, Black Hat Burns"
 description: Learn which white hat and black hat backlink methods work in 2026, what risks to avoid, and how small businesses can build safe links that last.
 image: "https://f9xr.org/articles/assets/post-images/white-hat-black-hat-backlink-methods-2026.webp"
 image_width: 1200
