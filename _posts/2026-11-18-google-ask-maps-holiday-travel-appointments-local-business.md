@@ -7,6 +7,7 @@ image_width: 1200
 image_height: 630
 image_caption: "Ask Maps builds holiday itineraries and checks appointment availability. Image: Google."
 date: 2026-11-18
+dateModified: 2026-11-18
 author: "F9XR Editorial Team"
 category: "Google Maps, Local SEO, AI Search News"
 permalink: /2026/11/18/google-ask-maps-holiday-travel-appointments-local-business.html

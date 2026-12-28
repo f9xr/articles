@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Is Your Site AI Spam? 9 Checks Before Google Decides"
 description: "Worried Google reads your site as AI spam? Run this 9-point self-audit on scaled content, thin pages, and trust signals before a spam update costs you traffic."
@@ -6,7 +6,7 @@ image: "https://f9xr.org/articles/assets/post-images/check-if-your-site-is-ai-sp
 image_width: 1200
 image_height: 630
 date: 2026-10-05
-dateModified: 2026-10-05
+dateModified: 2026-12-28
 author: "F9XR Editorial Team"
 tags: [AI spam, Google spam update, Scaled content abuse, AI content SEO, Google spam policies, Website audit, Local SEO, E-E-A-T, Answer engine optimization, Small business SEO]
 keywords: "is my site ai spam, ai spam check, google spam update, scaled content abuse, ai content seo, website audit checklist, doorway pages, e-e-a-t signals, ai detector accuracy, answer engine optimization"
@@ -91,7 +91,7 @@ Work through these in order and keep a simple spreadsheet. Mark each check pass,
 
 Pick ten pages at random and ask one question of each. If AI tools did not exist, would someone have bothered to write this page?
 
-If the honest answer is "no, it only exists because it was cheap to make," that is a warning sign. A page that exists because customers keep asking the question is healthy. A page that exists to catch one more keyword variation is not.
+If the answer is no, and the page only exists because it was cheap to make, that is a warning sign. A page that exists because customers keep asking the question is healthy. A page that exists to catch one more keyword variation is not.
 
 **Pass:** most pages have a clear reason to exist. **Fail:** many pages exist only to fill a keyword list.
 
@@ -122,7 +122,7 @@ Following Google's October guidance, check these separately.
 | Element | What to verify |
 |---|---|
 | Body copy | Every statistic, date, name, quote, and claim |
-| Title tags and meta descriptions | That they honestly describe the page |
+| Title tags and meta descriptions | That they accurately describe the page |
 | Structured data (schema) | Hours, address, phone, prices, and FAQ answers match what visitors see |
 | Image alt text | Describes the actual image, not a keyword list |
 | Outbound links | They work and support the claim |
@@ -202,7 +202,6 @@ Rule out the boring causes first: a broken analytics tag, a noindex tag added by
 
 **Pass:** no manual action, healthy indexing, no unexplained drop. **Fail:** large indexing gaps, or a drop that lines up with a spam update and a known weakness from the checks above.
 
-permalink: /2026/10/05/check-if-your-site-is-ai-spam-google.html
 ---
 
 ## Your Quick Risk Scorecard

@@ -8,6 +8,7 @@ image_height: 630
 image_caption: "An imprint page tells visitors who is legally responsible for a website."
 image_alt: "Legal documents and a laptop representing a website imprint page and business disclosure"
 date: 2026-11-24
+dateModified: 2026-11-24
 author: "F9XR Editorial Team"
 category: "Website Compliance, Small Business Website, SEO"
 permalink: /2026/11/24/what-is-an-imprint-page-who-needs-one.html

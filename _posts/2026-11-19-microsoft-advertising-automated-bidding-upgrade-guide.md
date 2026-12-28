@@ -7,6 +7,7 @@ image_width: 1200
 image_height: 630
 image_caption: "Microsoft says the rebuilt models adjust to target changes almost twice as fast. Image: Microsoft Advertising."
 date: 2026-11-19
+dateModified: 2026-11-19
 author: "F9XR Editorial Team"
 category: "Microsoft Ads, PPC, AI Advertising News"
 permalink: /2026/11/19/microsoft-advertising-automated-bidding-upgrade-guide.html

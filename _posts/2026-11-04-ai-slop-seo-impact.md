@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "AI Slop Is Quietly Hurting Your SEO: Here's the Fix"
 description: "AI slop can drain rankings, trust and AI search citations. Learn how Google sees low effort content and how to fix your site before it costs you."
@@ -7,6 +7,7 @@ image_width: 1200
 image_height: 630
 image_caption: "Generic copy is easy to replace. Specific proof is not."
 date: 2026-11-04
+dateModified: 2026-11-04
 author: "F9XR Editorial Team"
 tags: [AI Slop SEO, AI Slop, low effort content, scaled content abuse, Google spam update, E-E-A-T, AI content cleanup, local SEO, AEO, website quality]
 keywords: "AI slop SEO, how AI slop affects SEO, AI generated content SEO, low effort content, scaled content abuse, Google spam update, AI search visibility, E-E-A-T, local SEO, AEO"

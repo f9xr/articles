@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "How to Do SEO Research as a Junior Analyst"
 description: "New to SEO? Learn how to do SEO research like a junior analyst: keywords, competitors, local rankings and AI search, step by step. Start here."
@@ -6,6 +6,7 @@ image: "https://f9xr.org/articles/assets/post-images/how-to-do-seo-research-juni
 image_width: 1200
 image_height: 630
 date: 2026-10-24
+dateModified: 2026-12-28
 author: "F9XR Editorial Team"
 tags: [SEO research, junior SEO analyst, keyword research, local SEO, answer engine optimization, AEO, competitor analysis, search intent, Google Business Profile, small business SEO]
 keywords: "how to do SEO research, junior SEO analyst, SEO research for beginners, keyword research, competitor analysis, local SEO research, answer engine optimization, AEO"
@@ -47,7 +48,6 @@ A good junior analyst answers five questions:
 
 If your research does not end with a clear answer to question five, it is a data dump.
 
-permalink: /2026/10/24/how-to-do-seo-research-junior-seo-analyst.html
 ---
 
 ## Step 0: Understand the business before you touch a tool
@@ -113,7 +113,6 @@ These are examples. Real volumes and difficulty scores depend on your market and
 
 Group keywords into topic clusters, such as "root canal," "teeth whitening" and "braces," instead of treating each keyword as its own page. Search engines and AI systems both understand topics better than single phrases. When you are ready to write, this guide to [writing SEO friendly articles](https://f9xr.org/articles/2026/09/09/how-to-write-seo-friendly-articles.html) covers how to place those terms without stuffing them.
 
-permalink: /2026/10/24/how-to-do-seo-research-junior-seo-analyst.html
 ---
 
 ## Step 2: Search intent and SERP analysis
@@ -159,7 +158,6 @@ To find the real ones, search your top 10 keywords and list every domain that ap
 
 Backlink research also tells you what is realistic. If competitors have 500 referring domains and your client has 12, plan a longer road and say so in your report.
 
-permalink: /2026/10/24/how-to-do-seo-research-junior-seo-analyst.html
 ---
 
 ## Step 4: Local SEO research
@@ -196,7 +194,6 @@ You do not need to be a developer, but you do need to spot problems that block r
 
 For schema, start with [Schema.org](https://schema.org){:target="_blank" rel="noopener noreferrer"} and match the type to the page, not the other way around. Our [monthly website audit checklist](https://f9xr.org/articles/2026/09/03/monthly-website-audit-checklist.html) is a good routine to follow.
 
-permalink: /2026/10/24/how-to-do-seo-research-junior-seo-analyst.html
 ---
 
 ## Step 6: How to do SEO research for AI search (AEO)
@@ -252,7 +249,6 @@ Tie each recommendation to a number the client already cares about, whether that
 
 Always say what you could not verify. Being honest about limits builds trust faster than pretending the data is perfect.
 
-permalink: /2026/10/24/how-to-do-seo-research-junior-seo-analyst.html
 ---
 
 ## Tools every junior SEO analyst should know
@@ -281,7 +277,6 @@ Start free and add paid tools only when a real question demands one.
 - Trusting one tool. Tools disagree. Cross-check with Search Console and the live SERP.
 - No follow-through. Research that never becomes a task list does nothing for the client.
 
-permalink: /2026/10/24/how-to-do-seo-research-junior-seo-analyst.html
 ---
 
 ## A simple weekly workflow
@@ -307,7 +302,6 @@ permalink: /2026/10/24/how-to-do-seo-research-junior-seo-analyst.html
 - Test your visibility in ChatGPT, Gemini, Claude and Perplexity every month.
 - Finish every research project with a prioritized, plain-English action plan.
 
-permalink: /2026/10/24/how-to-do-seo-research-junior-seo-analyst.html
 ---
 
 ## Conclusion

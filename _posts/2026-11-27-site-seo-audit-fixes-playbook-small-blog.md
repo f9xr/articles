@@ -8,6 +8,7 @@ image_height: 630
 image_caption: "A site SEO audit is most useful when it ends with fixes, not just a report."
 image_alt: "Laptop and checklist representing a site SEO audit and fix workflow"
 date: 2026-11-27
+dateModified: 2026-12-28
 author: "F9XR Editorial Team"
 category: "Technical SEO, Site Audits, Small Business SEO"
 permalink: /2026/11/27/site-seo-audit-fixes-playbook-small-blog.html
@@ -162,7 +163,7 @@ For a broader quality pass, see [how to fact check and audit your website](https
 
 ## The Verification Checklist
 
-After fixes, we verified everything live. This is the part many teams skip. Do not skip it.
+After fixes, we verified everything live. This is the part many teams skip. Do not skip it. For structured data, we run pages through Google's [Rich Results Test](https://search.google.com/test/rich-results){:target="_blank" rel="noopener noreferrer"} and the [Schema Markup Validator](https://validator.schema.org/){:target="_blank" rel="noopener noreferrer"}.
 
 | Check | Pass Condition |
 | --- | --- |

@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Clipping Marketing: Is It the New Social Media Playbook?"
 description: "Clipping turns one long video into dozens of short clips for TikTok, Reels and Shorts. See how it works, what it costs, and if your business should try it."
@@ -6,6 +6,7 @@ image: "https://f9xr.org/articles/assets/post-images/2026-10-26-what-is-clipping
 image_width: 1200
 image_height: 630
 date: 2026-10-26
+dateModified: 2026-10-26
 author: "F9XR Editorial Team"
 tags: ["clipping marketing", "short-form video", "social media marketing", "content repurposing", "TikTok marketing", "Instagram Reels", "YouTube Shorts", "local business marketing", "startup growth", "digital presence"]
 keywords: "clipping marketing, what is clipping, clipping campaign, clipping for business, short-form video marketing, repurpose long-form video, video clipping for local business"

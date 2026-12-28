@@ -8,6 +8,7 @@ image_height: 630
 image_caption: "YouTube Studio can now cut a 16:9 podcast episode into vertical Shorts with automatic captions. Image: YouTube Help Community."
 image_credit: "Image: YouTube Help Community"
 date: 2026-11-16
+dateModified: 2026-11-16
 author: "F9XR Editorial Team"
 category: "YouTube, Video Marketing, AI Tools"
 permalink: /2026/11/16/youtube-clips-tool-podcast-episodes-shorts.html

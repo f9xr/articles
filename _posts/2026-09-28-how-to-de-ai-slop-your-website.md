@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "AI Slop Cleanup: Make Your Website Sound Human Again"
 description: "Is your website full of generic AI text? Learn how to spot AI slop, fix it page by page, and win back trust from Google, AI search, and customers."
@@ -7,7 +7,7 @@ image_width: 1200
 image_height: 630
 image_caption: "Generic copy is easy to spot and easy to replace. Specifics are the whole job."
 date: 2026-09-28
-dateModified: 2026-09-28
+dateModified: 2026-12-28
 author: "F9XR Editorial Team"
 tags: [AI slop, AI content cleanup, website content audit, scaled content abuse, E-E-A-T, helpful content, human written content, local SEO, AEO, website quality]
 keywords: "AI slop, how to remove AI content from website, AI content cleanup, de-AI slop website, scaled content abuse, website content audit, E-E-A-T, helpful content, human written content, local SEO, AEO, website quality"
@@ -37,6 +37,8 @@ This is a practical cleanup plan for business owners, startups, and local busine
 Google's [guidance on generative AI content](https://developers.google.com/search/docs/fundamentals/using-gen-ai-content){:target="_blank" rel="noopener noreferrer"} says it cares whether content is helpful and original, not which tool produced it. What its spam policies target is using automation to generate many pages without adding value for users, a practice it calls scaled content abuse. Careful AI-assisted drafting that a knowledgeable person checks and improves is a different thing entirely.
 
 So treat slop as a quality and honesty problem. A tired human copying a template produces it just as easily as a chatbot does, and the fix is the same either way.
+
+If you want to see the ranking and conversion cost first, our companion piece on [AI slop and its impact on SEO](https://f9xr.org/articles/2026/11/04/ai-slop-seo-impact.html) explains what generic pages do to trust and visibility.
 
 ## What AI Slop Looks Like on a Website
 

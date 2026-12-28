@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "YouTube View Counts Are Changing: What It Means"
 description: "YouTube now counts views from the first frame on all videos starting August 24, 2026. Here's what changes, what stays the same, and why it matters."
@@ -6,7 +6,7 @@ image: "https://f9xr.org/articles/assets/post-images/youtube-changes-how-it-coun
 image_width: 1200
 image_height: 630
 date: 2026-08-18
-dateModified: 2026-08-18
+dateModified: 2026-12-28
 author: "F9XR Editorial Team"
 tags: [Social Media Marketing, Search Everywhere Optimization, Content Marketing]
 keywords: "YouTube view counts, YouTube analytics, video marketing, engaged views, YouTube Partner Program, content strategy, watch hours, video SEO, creator economy, YouTube algorithm 2026"
@@ -72,7 +72,6 @@ This is an important detail: existing videos will keep their current public view
 | Partner Program eligibility | Qualified Shorts views and watch hours | Unchanged, still based on qualified metrics |
 | Historical video view counts | N/A | Not retroactively recalculated |
 
-permalink: /2026/08/18/youtube-changes-how-it-counts-views-long-form-live.html
 ---
 
 ## Earnings Still Use a Different, Stricter Metric
@@ -117,7 +116,6 @@ Not everyone is thrilled. The most common criticism is straightforward: a view c
 
 There's also a comparability issue worth noting for anyone tracking channel growth over time. A channel's view totals from September 2026 won't sit cleanly against numbers from July 2026, since the counting method itself changed in between. Reporting and historical trend analysis will need to account for that shift going forward.
 
-permalink: /2026/08/18/youtube-changes-how-it-counts-views-long-form-live.html
 ---
 
 ## What This Means for Business Owners Using YouTube
@@ -154,7 +152,6 @@ Local businesses rarely rely on YouTube view counts alone to judge success. What
 
 For startups building brand awareness through video content, the takeaway is similar. Bigger view counts might look nice on a slide deck, but investors and serious marketing partners increasingly know to ask about engagement and watch time specifically, not just raw view totals.
 
-permalink: /2026/08/18/youtube-changes-how-it-counts-views-long-form-live.html
 ---
 
 ## Practical Tips to Adapt Your YouTube Strategy
@@ -188,7 +185,6 @@ The F9XR Team helps business owners, startups, and local businesses build a vide
 
 If you're not sure how to adjust your YouTube reporting or content strategy around this update, that's a conversation worth having before your next round of performance reports.
 
-permalink: /2026/08/18/youtube-changes-how-it-counts-views-long-form-live.html
 ---
 
 ## Key Takeaways
@@ -208,7 +204,6 @@ YouTube's move to count views from the first frame across every format is a genu
 
 The smartest move is treating this update as a reason to double down on content that genuinely holds attention, not just content that triggers a first-frame play. If you want help building a video and digital content strategy that's grounded in real engagement rather than inflated metrics, the F9XR Team supports business owners with exactly this kind of thinking across [website development](https://f9xr.org/pages/services.html), [website redesign](https://f9xr.org/pages/services.html), [local SEO](https://f9xr.org/pages/services.html), and broader [digital presence strategy](https://f9xr.org/pages/services.html).
 
-permalink: /2026/08/18/youtube-changes-how-it-counts-views-long-form-live.html
 ---
 
 

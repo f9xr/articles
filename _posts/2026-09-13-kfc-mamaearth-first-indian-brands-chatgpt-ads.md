@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "KFC, Mamaearth Become First Indian Brands on ChatGPT Ads"
 description: "KFC India and Mamaearth are the first Indian brands advertising on ChatGPT. Here's what this shift to conversational AI ads means for your business."
@@ -7,7 +7,7 @@ image_width: 1200
 image_height: 630
 image_credit: "Image: OpenAI Ads campaign visual"
 date: 2026-09-13
-dateModified: 2026-09-13
+dateModified: 2026-12-28
 author: "F9XR Editorial Team"
 tags: [ChatGPT Advertising, KFC India, Mamaearth, OpenAI Ads Manager, Conversational AI Marketing, AEO, India Advertising News, AI Search Optimization, Digital Marketing Trends, F9XR Team]
 keywords: "ChatGPT Advertising, ChatGPT Ads India, KFC India ChatGPT ads, Mamaearth ChatGPT ads, OpenAI Ads Manager, conversational AI marketing, AEO, AI search optimization, conversational ads, digital marketing trends"
@@ -54,7 +54,6 @@ Both campaigns arrive alongside a third entrant, Sebamed, which worked with WPP 
 
 <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:share:7500403076328026112?collapsed=1" height="669" width="504" frameborder="0" allowfullscreen="" title="Embedded post"></iframe>
 
-permalink: /2026/09/13/kfc-mamaearth-first-indian-brands-chatgpt-ads.html
 ---
 
 ## Why This Is Happening Now: OpenAI's Ad Rollout in India
@@ -80,7 +79,6 @@ For example, someone might ask ChatGPT "what are the best affordable meal option
 
 This is the shift Singh described when he called it the move "from the search bar to the conversation." Food decisions, and really most purchase decisions, have always happened through some form of internal or social conversation: what sounds good tonight, what's worth trying, what fits the budget. AI platforms like ChatGPT are now becoming part of that conversation directly, rather than just an information lookup tool.
 
-permalink: /2026/09/13/kfc-mamaearth-first-indian-brands-chatgpt-ads.html
 ---
 
 ## What ChatGPT Advertising Means for Business Owners and Startups
@@ -115,7 +113,6 @@ You don't need a big campaign budget to start preparing. These moves are low-cos
 4. Watch how your competitors respond. If brands in your industry start testing ChatGPT ads, monitor how their campaigns perform and adjust your own strategy accordingly rather than waiting until the space becomes crowded.
 5. Don't abandon traditional SEO in the process. Conversational AI advertising is a new channel, not a replacement for the search visibility and website optimization that still drives a large share of discovery today. Making your [site visible to AI engines](https://f9xr.org/articles/2026/08/14/steps-make-business-site-visible-to-ai.html) works alongside classic SEO, not instead of it.
 
-permalink: /2026/09/13/kfc-mamaearth-first-indian-brands-chatgpt-ads.html
 ---
 
 ## Key Takeaways
@@ -143,7 +140,6 @@ The **F9XR Team** helps businesses prepare for this shift through:
 
 As conversational AI becomes a bigger part of how customers discover and decide, the businesses that prepare now, rather than waiting until it gets crowded, will have the clearer advantage.
 
-permalink: /2026/09/13/kfc-mamaearth-first-indian-brands-chatgpt-ads.html
 ---
 
 ## Conclusion

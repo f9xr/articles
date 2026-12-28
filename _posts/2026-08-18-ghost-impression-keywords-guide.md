@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Ghost Impression Keywords: Why You Rank, No Clicks"
 description: "Learn what ghost impression keywords are, why they show up in Search Console, and how to turn phantom visibility into real clicks in 2026."
@@ -6,7 +6,7 @@ image: "https://f9xr.org/articles/assets/post-images/ghost-impression-keywords-g
 image_width: 1200
 image_height: 630
 date: 2026-08-18
-dateModified: 2026-08-18
+dateModified: 2026-12-28
 author: "F9XR Editorial Team"
 tags: [Search Console, AI Overviews, Search Intent, On-Page SEO, Technical SEO, Local SEO, AEO]
 keywords: "ghost impression keywords, Google Search Console CTR, click through rate optimization, AI Overviews SEO impact, search intent optimization, meta title description tips, GSC impressions bug, technical SEO diagnostics, local business SEO, AEO answer engine optimization"
@@ -72,7 +72,7 @@ A regional URL, a French subdirectory for example, can occasionally start rankin
 
 ### Step 1: Sort by Impressions, Then Check CTR
 
-Open the Performance report in Search Console, sort your query list by impressions from highest to lowest, and scan the CTR column next to each one. Any keyword with a meaningful impression count and a CTR near zero is a candidate worth investigating.
+Open the [Performance report](https://support.google.com/webmasters/answer/7576553){:target="_blank" rel="noopener noreferrer"} in Search Console, sort your query list by impressions from highest to lowest, and scan the CTR column next to each one. Any keyword with a meaningful impression count and a CTR near zero is a candidate worth investigating.
 
 ### Step 2: Check Average Position Before Assuming Something's Broken
 

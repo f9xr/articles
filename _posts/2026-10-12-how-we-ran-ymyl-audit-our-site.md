@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "How We Ran a YMYL Audit on Our Own Site"
 description: "A YMYL audit is not only for finance and health sites. Here is how we audited our own site, what we found, and the process you can copy."
@@ -7,7 +7,7 @@ image_width: 1200
 image_height: 630
 image_caption: "How F9XR Articles audited its own site for YMYL and E-E-A-T gaps."
 date: 2026-10-12
-dateModified: 2026-10-12
+dateModified: 2026-12-28
 author: "F9XR Editorial Team"
 tags: [YMYL audit, E-E-A-T, SEO audit, trust signals, content quality, Google Search Quality, answer engine optimization, SEO for small business, local SEO, F9XR Team]
 keywords: "YMYL audit, YMYL SEO, E-E-A-T audit, trust signals, SEO audit process, content quality audit, Google Search Quality Rater Guidelines, YMYL for marketing sites, website trust audit, E-E-A-T checklist"
@@ -27,7 +27,7 @@ permalink: /2026/10/12/how-we-ran-ymyl-audit-our-site.html
 
 Two years ago, YMYL felt like a term for hospitals, banks, and law firms. Not a marketing blog run by a small agency.
 
-Then we read our own archive a little more honestly. F9XR Articles publishes advice on ad budgets, hosting costs, domain purchases, and recovering traffic after a spam penalty. Readers make spending decisions partly on what we write. Under Google's Search Quality Rater Guidelines, that is enough to land a site in the lower half of YMYL scrutiny, even when nobody is handing out medical or investment advice.
+Then we read our own archive a little more honestly. F9XR Articles publishes advice on ad budgets, hosting costs, domain purchases, and recovering traffic after a spam penalty. Readers make spending decisions partly on what we write. Under Google's [Search Quality Rater Guidelines](https://guidelines.raterhub.com/searchqualityevaluatorguidelines.pdf){:target="_blank" rel="noopener noreferrer"}, that is enough to land a site in the lower half of YMYL scrutiny, even when nobody is handing out medical or investment advice.
 
 So we audited ourselves. This is the write-up. Why a marketing site still qualifies as YMYL, the five-pass method we used, what we found on our own pages, and the scoring sheet you can run on your site this week.
 
@@ -49,7 +49,6 @@ That test catches more sites than people expect:
 
 We are the last example. Our content is educational marketing, not medical advice. But a post about hosting choice, or a [paid indexing service](https://f9xr.org/articles/2026/08/30/how-paid-indexing-services-work-tech-truth-risks.html), can steer a real purchase. That is a money decision. So we are in the YMYL conversation whether we like it or not.
 
-permalink: /2026/10/12/how-we-ran-ymyl-audit-our-site.html
 ---
 
 ## Why We Audited Our Own Site
@@ -80,7 +79,6 @@ We did not buy a tool. We read our own repository, counted things, and wrote dow
 
 The output looked like any audit report: findings, evidence, priority, fix. That structure matters, because it turns a vague worry into three or four concrete tasks.
 
-permalink: /2026/10/12/how-we-ran-ymyl-audit-our-site.html
 ---
 
 ## What We Found on Our Own Site
@@ -121,7 +119,6 @@ You do not need our specific numbers. You need a checklist that forces an honest
 
 A page that scores 16 is in good shape. A high-risk page that scores under 10 is where you start. The rubric is not a ranking formula. It is a way to make the invisible visible, the same idea behind our [E-E-A-T checklist](https://f9xr.org/articles/2026/08/04/google-e-e-a-t-checklist-every-seo-should-bookmark.html).
 
-permalink: /2026/10/12/how-we-ran-ymyl-audit-our-site.html
 ---
 
 ## How to Run This Audit on Your Site
@@ -158,7 +155,6 @@ A few traps showed up while we worked, and they are common enough to name.
 
 None of these are exotic. They are the defaults when a team grows faster than its process, which is exactly why the audit is worth running before someone else runs it on you.
 
-permalink: /2026/10/12/how-we-ran-ymyl-audit-our-site.html
 ---
 
 ## Key Takeaways

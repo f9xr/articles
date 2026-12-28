@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Text-Heavy Pages: SEO Win or Costly Mistake?"
 description: "Are long, text-heavy pages good for SEO? See the real pros, cons and a simple way for business owners to decide what to publish."
@@ -6,6 +6,7 @@ image: "https://f9xr.org/articles/assets/post-images/text-heavy-pages-seo-benefi
 image_width: 1200
 image_height: 630
 date: 2026-11-02
+dateModified: 2026-12-28
 author: "F9XR Editorial Team"
 tags: [Text-Heavy Pages SEO, SEO Content Strategy, Long-Form Content, Word Count SEO, Thin Content, Search Intent, Answer Engine Optimization, Local SEO, On-Page SEO, Website Content]
 keywords: "text-heavy pages SEO, long-form content, word count and rankings, thin content, content depth, helpful content, search intent, featured snippets, AI Overviews, answer engine optimization, readability, bounce rate, Core Web Vitals, topical authority, E-E-A-T, local SEO, service pages"
@@ -41,7 +42,6 @@ The opposite is a lean page. A short answer, a simple service page, a landing pa
 
 Neither format wins by default. What matters is whether the page matches what the searcher wants.
 
-permalink: /2026/11/02/text-heavy-pages-seo-benefits-drawbacks.html
 ---
 
 ## What Google says about length
@@ -82,7 +82,6 @@ ChatGPT, Gemini, Claude and Perplexity pull from pages that explain a topic clea
 
 Detailed pages create room for specific examples, author credentials, sources and first-hand observations. Those are the building blocks of E-E-A-T, the experience, expertise, authoritativeness and trust that Google's quality guidelines emphasize.
 
-permalink: /2026/11/02/text-heavy-pages-seo-benefits-drawbacks.html
 ---
 
 ## Text-heavy pages SEO: the real drawbacks
@@ -126,7 +125,6 @@ SEO tools often warn when a page is very short. That warning is useful for an in
 | Main risk | Filler, slow loading, buried answers | Thin content, missing trust signals |
 | Maintenance | More frequent updates | Easier to keep current |
 
-permalink: /2026/11/02/text-heavy-pages-seo-benefits-drawbacks.html
 ---
 
 ## What the data says about length and rankings
@@ -170,7 +168,6 @@ Whatever the length, make the page easy to scan. Use descriptive headings, short
 
 Check Search Console and analytics for impressions, clicks, engagement and conversions. If a long page ranks but does not convert, tighten it. If a short page does not rank, add the missing depth. Let the data settle the argument.
 
-permalink: /2026/11/02/text-heavy-pages-seo-benefits-drawbacks.html
 ---
 
 ## Three examples
@@ -198,7 +195,6 @@ The pattern is the same in each row. Length follows the decision the reader is t
 9. Compress images and lazy load embeds so long pages stay fast.
 10. Write like a person. If it sounds like a template, readers and quality systems will treat it like one. Our piece on [how to write SEO friendly articles](https://f9xr.org/articles/2026/09/09/how-to-write-seo-friendly-articles.html) covers readability in detail.
 
-permalink: /2026/11/02/text-heavy-pages-seo-benefits-drawbacks.html
 ---
 
 ## Key takeaways

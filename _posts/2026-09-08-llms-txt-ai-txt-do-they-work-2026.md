@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "llms.txt and ai.txt in 2026: Do They Really Work?"
 description: "llms.txt, llms-full.txt, and ai.txt explained plainly. What the 2026 data shows, what they're actually for, and whether you need them."
@@ -6,7 +6,7 @@ image: "https://f9xr.org/articles/assets/post-images/llms-txt-ai-txt-do-they-wor
 image_width: 1200
 image_height: 630
 date: 2026-09-08
-dateModified: 2026-09-08
+dateModified: 2026-12-28
 author: "F9XR Editorial Team"
 tags: [llms.txt, ai.txt, AEO, AI Search Optimization, Robots.txt, Technical SEO, Generative Engine Optimization, AI Crawlers, Schema Markup, Website Structure]
 keywords: "llms.txt, ai.txt, llms-full.txt, AI search optimization, AI crawlers, robots.txt, generative engine optimization, technical SEO, schema markup, AI visibility"
@@ -61,7 +61,6 @@ llms-full.txt is a companion file that goes further, often including large chunk
 
 ai.txt is often confused with llms.txt, but it solves a completely different problem. It was created by [Spawning AI](https://site.spawning.ai/spawning-ai-txt){:target="_blank" rel="noopener noreferrer"} specifically to let website owners declare permissions around AI training, essentially saying "you may or may not use my content to train your models." It's closer in spirit to a consent form than a site map, and it's read at the point content is downloaded for training rather than during general crawling.
 
-permalink: /2026/09/08/llms-txt-ai-txt-do-they-work-2026.html
 ---
 
 ## Does llms.txt Actually Work? Here's What the Data Shows
@@ -99,7 +98,6 @@ Here's the fair, balanced answer. Having an llms.txt file on your site is low ri
 
 ai.txt carries a different kind of consideration entirely, since it's about content permissions rather than AI search visibility. A handful of AI companies and researchers have said they respect ai.txt as a training data signal, and it plays a similar advisory role to robots.txt, meaning compliance depends on the AI company's willingness to honor it rather than any technical enforcement. If you're a content creator or publisher concerned specifically about your work being used to train AI models without consent, ai.txt is a reasonable, low effort step to take, understanding that adherence isn't guaranteed and it won't do anything for how you show up in AI generated answers.
 
-permalink: /2026/09/08/llms-txt-ai-txt-do-they-work-2026.html
 ---
 
 ## What Actually Helps You Show Up in AI Search Answers
@@ -143,7 +141,6 @@ At F9XR Team, we work with Chartered Accountants, Company Secretaries, Cost and 
 
 If you've been told you're falling behind because you don't have an llms.txt file, take a breath. You're not. There are more impactful places to focus first, and we can help you figure out exactly where those are for your specific business. [Get in touch](https://f9xr.org/pages/contact.html) to talk through what makes sense for your situation.
 
-permalink: /2026/09/08/llms-txt-ai-txt-do-they-work-2026.html
 ---
 
 ## Key Takeaways

@@ -7,6 +7,7 @@ image_width: 1200
 image_height: 630
 image_caption: "United Airlines now requires written permission before AI agents search, book or buy on its site."
 date: 2026-11-15
+dateModified: 2026-11-15
 author: "Mohammed Ahetasham Uddin"
 category: "AI Search News"
 permalink: /2026/11/15/united-airlines-ai-agents-ask-permission-search-indexing.html

@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Monthly Website Audit: 15 Checks, Real Findings"
 description: "What a real monthly website audit found on a 75 page site: 15 checks, 3 fixed defects, 3 false alarms, and the growth gap that mattered most."
@@ -6,7 +6,7 @@ image: "https://f9xr.org/articles/assets/post-images/monthly-website-audit-real-
 image_width: 1200
 image_height: 630
 date: 2026-10-01
-dateModified: 2026-10-01
+dateModified: 2026-12-28
 author: "F9XR Editorial Team"
 tags: [Monthly Website Audit, Technical SEO, SEO Audit, Website Maintenance, Meta Descriptions, Schema Markup, Web Security, AEO, Internal Linking, Core Web Vitals]
 keywords: "monthly website audit, seo audit findings, technical seo audit, meta description length, noindex pages, schema markup audit, internal linking audit, website maintenance checklist, github actions permissions, aeo audit"
@@ -157,7 +157,6 @@ A monthly website audit earns its keep through the boring checks that nobody ask
 
 The most useful output of the pass was the list of things that looked broken and turned out to be correct. That list is what stops a future audit from breaking a working site. If you want the same thing run against your own property, teams like F9XR handle this as part of ongoing [website development and redesign](https://f9xr.org/pages/services.html){:target="_blank" rel="noopener noreferrer"} and technical SEO maintenance, and the F9XR [SEO CodeBase Auditor skill](https://f9xr.org/articles/2026/07/31/f9xr-seo-codebase-auditor-skill-guide.html){:target="_blank" rel="noopener noreferrer"} reads your codebase and writes the same report automatically. For the step-by-step flow, see our [Codebase Auditor install and update guide](https://f9xr.org/dev9b/p/how-to-install-update-f9xr-codebase-auditor-skill/).
 
-permalink: /2026/10/01/monthly-website-audit-real-findings.html
 ---
 
 *Produced using AI-assisted research and drafting workflows, then reviewed and edited by the F9XR editorial team. See our [Editorial Policy](https://f9xr.org/articles/press/editorial-policy.html) for how we create and verify content.*

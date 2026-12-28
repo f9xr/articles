@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Google Bans Fixed-Quota Betting Ads in Brazil"
 description: "Google now bans fixed-quota betting ads in Brazil. Learn what changed, who is affected, how recertification works, and what advertisers should do next."
@@ -6,7 +6,7 @@ image: "https://f9xr.org/articles/assets/post-images/google-bans-fixed-quota-bet
 image_width: 1200
 image_height: 630
 date: 2026-10-12
-dateModified: 2026-10-12
+dateModified: 2026-12-28
 author: "Mohammed Ahetasham Uddin"
 tags: [Google Ads, Google Ads Policy, Brazil, Betting Ads, Gambling Advertising, Fixed Odds Betting, Digital Advertising News, PPC Compliance, Local SEO, Business Marketing]
 keywords: "Google bans fixed-quota betting ads in Brazil, Google Ads gambling and games policy Brazil, fixed odds betting ban Brazil, MP 1.394, Google Ads policy update, Brazil betting advertising"
@@ -36,7 +36,6 @@ You may not run a betting brand. But if you buy ads, manage campaigns for client
 
 **Did Google ban fixed-quota betting ads in Brazil?** Yes. As of September 30, 2026, Google Ads disallows the promotion of fixed quota betting in Brazil, removes the category from the permitted gambling types, and will no longer certify advertisers for it. Existing Brazil certificates for lotteries and horse racing are also revoked, and those advertisers must re-apply.
 
-permalink: /2026/10/12/google-bans-fixed-quota-betting-ads-brazil.html
 ---
 
 ## Quick Facts at a Glance
@@ -103,7 +102,6 @@ Fixed quota betting is the English version of the Brazilian term *apostas de quo
 
 The distinction matters for compliance teams. The ban targets one category, not gambling as a whole. Lotteries that are authorized by law fall outside the measure, and daily fantasy sports still has its own path.
 
-permalink: /2026/10/12/google-bans-fixed-quota-betting-ads-brazil.html
 ---
 
 ## Why Google Banned Fixed-Quota Betting Ads in Brazil
@@ -145,7 +143,6 @@ The reversal is sharp. Brazil built this licensed market only recently. When Goo
 | Sports media, clubs and creators | Sponsorship and promotional material tied to fixed-odds betting falls under the national measure | Review contracts and content with a lawyer |
 | Local and general businesses | No direct ban, but sports related promotions can drift near sensitive categories | Keep ads and pages clearly separate from betting content |
 
-permalink: /2026/10/12/google-bans-fixed-quota-betting-ads-brazil.html
 ---
 
 ## The Legal Picture Is Still Moving
@@ -174,7 +171,6 @@ Gambling, finance, health and similar topics sit in what search professionals ca
 
 Google handles gambling country by country. A campaign that is fine in one market can be disallowed in another. If you advertise across borders, check the local policy page and the local law for each market, every time.
 
-permalink: /2026/10/12/google-bans-fixed-quota-betting-ads-brazil.html
 ---
 
 ## Practical Steps You Can Take This Week
@@ -213,7 +209,6 @@ The strongest protection against a sudden policy shock is an online presence you
 
 Organic and local visibility will not replace every paid channel, but it softens the blow when one disappears. The return on that work is slower to show up than a paid click, and it does not vanish when a policy changes.
 
-permalink: /2026/10/12/google-bans-fixed-quota-betting-ads-brazil.html
 ---
 
 ## How F9XR Team Can Help
@@ -241,7 +236,6 @@ If you want a more resilient digital presence, you can [contact the F9XR Team](h
 - Treat Google's rule as in force until Google says otherwise, regardless of court news.
 - Every business can learn from this: diversify traffic, monitor policy changes and invest in channels you own.
 
-permalink: /2026/10/12/google-bans-fixed-quota-betting-ads-brazil.html
 ---
 
 ## Conclusion

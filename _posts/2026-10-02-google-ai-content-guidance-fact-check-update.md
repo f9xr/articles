@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Google AI Content Guidance: Fact-Check by Hand"
 description: "Google AI content guidance now says fact-check by hand. What changed on October 1, 2026, and the review workflow worth putting in place."
@@ -8,7 +8,7 @@ image_width: 1200
 image_height: 630
 image_credit: "Photo by <a href=\"https://unsplash.com/@dyno8426?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText\" target=\"_blank\" rel=\"noopener noreferrer\">Adarsh Chauhan</a> on <a href=\"https://unsplash.com/photos/the-google-logo-is-displayed-on-the-side-of-a-building-r-oebX7qWxM?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
 date: 2026-10-02
-dateModified: 2026-10-02
+dateModified: 2026-12-28
 author: "Mohammed Ahetasham Uddin"
 tags: [Google AI content guidance, AI content fact-checking, AI hallucinations, Scaled content abuse, Generative AI, Google Search Central, Content quality, E-E-A-T, Small business SEO, Answer engine optimization]
 keywords: "google ai content guidance, fact-check ai content, ai hallucinations, generative ai content guidelines, scaled content abuse, search quality rater guidelines, ai-generated metadata, using ai for seo content"
@@ -122,7 +122,7 @@ You do not need a team for this. You need a sequence.
 4. **Add what only you know.** Replace filler with your process, your photographs, your customer stories, your local knowledge. This is also what lifts originality, which is what our [E-E-A-T checklist](https://f9xr.org/articles/2026/08/04/google-e-e-a-t-checklist-every-seo-should-bookmark.html) is built around.
 5. **Review metadata and schema separately.** Titles, descriptions, alt text, and structured data get their own pass. Our [schema markup guide](https://f9xr.org/articles/2026/09/26/schema-markup-generator-guide-why-it-matters.html) covers the validation side.
 6. **Edit for a human voice.** Generic phrasing is a quality signal in its own right. If you want a process for that, see [how to de-AI-slop your website](https://f9xr.org/articles/2026/09/28/how-to-de-ai-slop-your-website.html).
-7. **Get a second pair of eyes.** The author reads what they intended to write, not what they wrote. Make this a rule for anything risky.
+7. **Get a second pair of eyes.** The author reads what they intended to write, not what they wrote. Make this a rule for anything risky. Tools can speed that pass up: we tested [Herringbone's Quality Rater tool](https://f9xr.org/articles/2026/10/20/qualityrater-herringbone-ai-tool-review-how-it-works.html) on one of our own articles to see how it grades a page, and Google's [Deep Review](https://f9xr.org/articles/2026/11/21/what-is-google-deep-review-guide.html) can check long documents for internal contradictions.
 8. **Date-stamp the page.** Record when it was last verified and revisit it, because facts decay. Our [monthly website audit checklist](https://f9xr.org/articles/2026/09/03/monthly-website-audit-checklist.html) fits this into a routine you can hand to someone else.
 
 Steps two and three carry most of the value. If you only have thirty minutes per page, spend them there.

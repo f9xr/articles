@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "GA4 Adds Include Filters for Hostnames (Finally)"
 description: "Google Analytics now lets you include, not just exclude, hostnames. Here's what the new GA4 filter means for your reporting data."
@@ -7,7 +7,7 @@ image_width: 895
 image_height: 573
 image_caption: "GA4's Data filters section now supports include filters for hostnames, so you can approve trusted domains instead of maintaining a growing blocklist."
 date: 2026-09-22
-dateModified: 2026-09-22
+dateModified: 2026-12-28
 author: "Mohammed Ahetasham Uddin"
 tags: [hostname filter, Google Analytics 4, ga4 update, data filters, analytics, website analytics, digital marketing tools, local seo, startup marketing, marketing analytics]
 keywords: "GA4 hostname filter, include filter, Google Analytics 4, data filters, exclude filter, referral spam, website analytics, local SEO, marketing analytics, GA4 update"
@@ -68,7 +68,6 @@ For most small businesses and startups running a single primary domain (plus may
 <img src="https://f9xr.org/articles/assets/post-images/ga4-hostname-filter-settings-diagram.webp" alt="Illustration of the GA4 Data filters section showing include and exclude hostname filter options side by side" title="GA4 hostname filter include and exclude options" width="895" height="517" loading="lazy" />
 <p style="text-align:center; color:#71717a; font-size:0.85em; margin-top:0.4em;">Include vs exclude hostname filters in GA4's Data filters section.</p>
 
-permalink: /2026/09/22/google-analytics-include-filters-hostnames.html
 ---
 
 ## Why This Update Matters for Business Owners
@@ -101,7 +100,6 @@ If you have been reporting on raw sessions and bounce rate, this is the moment t
 
 One practical point: if you are considering switching analytics tools entirely because the data has felt unreliable, a filtered GA4 property may be all you need. Our [GoatCounter guide](https://f9xr.org/articles/2026/08/29/goatcounter-guide-what-it-is-how-to-set-it-up.html) covers the tradeoffs if you do want to compare options, but the hostname include filter fixes the root cause without a migration.
 
-permalink: /2026/09/22/google-analytics-include-filters-hostnames.html
 ---
 
 ## How to Set Up an Include Filter for Hostnames in GA4
@@ -151,7 +149,6 @@ Once you're confident the filter is behaving correctly, switch it to Active. Set
 | E-commerce and DTC brands | Reduces skewed conversion metrics caused by scraper or spam traffic |
 | Agencies managing multiple client properties | Faster, more standardized setup across accounts using an approved domain list |
 
-permalink: /2026/09/22/google-analytics-include-filters-hostnames.html
 ---
 
 ## Key Takeaways
@@ -171,7 +168,6 @@ Setting up analytics correctly is one of those things that seems small until it 
 
 If you're not sure whether your GA4 data is even reliable right now, that's usually a good sign it's worth a second look. A quick hostname audit is low effort, and it tells you fast whether your reporting is built on solid ground.
 
-permalink: /2026/09/22/google-analytics-include-filters-hostnames.html
 ---
 
 ## Conclusion

@@ -6,6 +6,7 @@ image: "https://f9xr.org/articles/assets/post-images/soft-404-vs-404-seo-how-to-
 image_width: 1200
 image_height: 630
 date: 2026-11-10
+dateModified: 2026-12-28
 author: "F9XR Editorial Team"
 category: "Technical SEO, Website Maintenance"
 permalink: /2026/11/10/soft-404-vs-404-seo-how-to-fix.html
@@ -15,7 +16,7 @@ faq:
   - q: "What is a soft 404 error?"
     a: "A soft 404 is a page that looks like an error or has almost no content, but the server still returns a \"200 OK\" success status. Google detects the mismatch and flags it in Search Console."
   - q: "What is the difference between a soft 404 and a 404?"
-    a: "A 404 is a server response that honestly says a page does not exist. A soft 404 sends a success code while the page looks missing or empty, so search engines must guess that it is an error."
+    a: "A 404 is a server response that clearly says a page does not exist. A soft 404 sends a success code while the page looks missing or empty, so search engines must guess that it is an error."
   - q: "Do soft 404s hurt SEO?"
     a: "They can. Google usually leaves soft 404 pages out of its index, wastes crawl effort on them and may miss useful pages that were wrongly flagged. They do not usually penalize an entire website."
   - q: "How do I fix a soft 404?"
@@ -50,7 +51,7 @@ Usually a page that says something like "404, page not found." Good websites sty
 
 Not by itself. Pages disappear on every healthy website: you delete an old offer, fix a typo in a URL, retire a product. Google's [documentation on how HTTP status codes affect its crawlers](https://developers.google.com/search/docs/crawling-indexing/http-network-errors){:target="_blank" rel="noopener noreferrer"} explains that a 404 simply tells it the page does not exist, and Google drops such URLs from its index over time. A normal 404 on a page that should not exist is not a penalty on the rest of your site.
 
-The trouble starts in two places: when an important page returns a 404 by accident, and when pages that should be 404s do not say so honestly. That second case is the soft 404.
+The trouble starts in two places: when an important page returns a 404 by accident, and when pages that should be 404s do not say so plainly. That second case is the soft 404.
 
 ---
 
@@ -169,7 +170,7 @@ If you removed a page and there is no replacement with similar content, return a
 
 ### Fix 2: Use a 301 redirect only when there is a real match
 
-Redirect an old page to the closest relevant page: an old "teeth whitening offer" to the main "teeth whitening" service page, for example. [Google's redirect guidance](https://developers.google.com/search/docs/crawling-indexing/301-redirects){:target="_blank" rel="noopener noreferrer"} recommends this over blanket redirects. Do not send everything to the homepage. If no close match exists, a 404 is the honest answer.
+Redirect an old page to the closest relevant page: an old "teeth whitening offer" to the main "teeth whitening" service page, for example. [Google's redirect guidance](https://developers.google.com/search/docs/crawling-indexing/301-redirects){:target="_blank" rel="noopener noreferrer"} recommends this over blanket redirects. Do not send everything to the homepage. If no close match exists, a 404 is the right response.
 
 Googlebot follows up to 10 redirect hops, but keep chains short, ideally a single jump. Our [monthly website audit checklist](https://f9xr.org/articles/2026/09/03/monthly-website-audit-checklist.html) includes checking redirect chains.
 
@@ -272,7 +273,7 @@ Hosting also plays a part in speed and reliability, which we cover in [how your 
 
 ---
 
-## Say What You Mean
+## Conclusion: Say What You Mean
 
 A 404 is your website being honest. A soft 404 is your website being unclear. Search engines, AI tools and customers all prefer honesty: pages that exist should be useful, and pages that do not exist should say so plainly.
 

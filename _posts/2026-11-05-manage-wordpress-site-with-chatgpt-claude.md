@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Run Your WordPress Site From Chat: Claude and ChatGPT"
 description: "Manage your WordPress site with ChatGPT and Claude from chat: alt text, business details and comments. Free plans get access through November."
@@ -7,6 +7,7 @@ image_width: 1200
 image_height: 630
 image_caption: "WordPress.com's AI agent can take routine site chores off your list. Image: WordPress.com."
 date: 2026-11-05
+dateModified: 2026-12-28
 author: "Mohammed Ahetasham Uddin"
 tags: [WordPress.com MCP, ChatGPT for WordPress, Claude for WordPress, AI website management, Website maintenance, Alt text SEO, Local business websites, Small business SEO, AI agents for business, Website chores]
 keywords: "manage WordPress site with ChatGPT and Claude, WordPress.com MCP, AI agent for website maintenance, WordPress alt text, update business details on website, WordPress comment moderation, website chores automation"
@@ -46,7 +47,6 @@ WordPress.com also states that the MCP server does not share data with the AI mo
 
 Most small business websites do not fail from one big mistake. They drift. A price changes in one place but not another. Photos go up without descriptions. Comments pile up unread. None of it is hard, but all of it takes time from selling and serving customers. Handing the searching and sorting to an agent gives that time back. You still make every decision that carries risk.
 
-permalink: /2026/11/05/manage-wordpress-site-with-chatgpt-claude.html
 ---
 
 ## Who Can Manage a WordPress Site With ChatGPT and Claude?
@@ -78,7 +78,6 @@ Setup takes a few minutes. The connection stays available for the sites you allo
 
 If the agent cannot find your tools, restart the client and start a new chat. MCP connections and tool lists are cached.
 
-permalink: /2026/11/05/manage-wordpress-site-with-chatgpt-claude.html
 ---
 
 ## Four Website Chores You Can Hand Off
@@ -146,7 +145,6 @@ Backups deserve a careful reading. Restoring from a backup is available on Busin
 
 AI features are also opt-in. You can review individual features in your site's [AI tools settings](https://wordpress.com/support/ai/){:target="_blank" rel="noopener noreferrer"}, so nothing has to be switched on if you would rather not use it.
 
-permalink: /2026/11/05/manage-wordpress-site-with-chatgpt-claude.html
 ---
 
 ## Practical Tips Before You Hand Over the Keys
@@ -176,7 +174,6 @@ The financial case is simple. An agent that finds three outdated prices and fort
 
 If you want a routine to follow, our [monthly website audit checklist](https://f9xr.org/articles/2026/09/03/monthly-website-audit-checklist.html) pairs well with an agent. Let it do the finding. You do the judging.
 
-permalink: /2026/11/05/manage-wordpress-site-with-chatgpt-claude.html
 ---
 
 ## Limits Worth Knowing
@@ -204,7 +201,6 @@ Here is where we can help:
 
 You can read how we approach automation in our [guide to AI agents for marketing workflows](https://f9xr.org/articles/2026/09/17/ai-agents-automate-business-marketing-workflow.html) or reach us through the [contact page](https://f9xr.org/articles/press/contact.html).
 
-permalink: /2026/11/05/manage-wordpress-site-with-chatgpt-claude.html
 ---
 
 ## Key Takeaways

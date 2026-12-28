@@ -7,6 +7,7 @@ image_width: 1200
 image_height: 630
 image_caption: "Ahrefs MCP connects Claude, ChatGPT and other AI assistants to live Ahrefs SEO data."
 date: 2026-11-18
+dateModified: 2026-11-18
 author: "Masna Sudhir"
 category: "SEO Tools, AI, MCP"
 permalink: /2026/11/18/what-is-ahrefs-mcp-setup-and-use-guide.html

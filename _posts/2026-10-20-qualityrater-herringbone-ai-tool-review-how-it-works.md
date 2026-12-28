@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Herringbone Quality Rater Tool: We Tested It on Our Post"
 description: "We ran our own article through qualityrater.herringbone.ai. Here is how the AI quality rater works, what it scored us, and what it cannot see."
@@ -6,6 +6,7 @@ image: "https://f9xr.org/articles/assets/post-images/qualityrater-herringbone-ai
 image_width: 1200
 image_height: 630
 date: 2026-10-20
+dateModified: 2026-12-28
 author: "F9XR Editorial Team"
 tags: [Herringbone Quality Rater, Quality Rater Guidelines, Page Quality Rating, Google E-E-A-T, AI Content Audit, Needs Met, Content Quality, SEO Tools 2026, Answer Engine Optimization, Small Business SEO]
 keywords: "qualityrater.herringbone.ai, Herringbone Quality Rater, quality rater tool, Google Search Quality Rater Guidelines, Page Quality rating, Needs Met, AI content audit, E-E-A-T, SEO tools 2026, answer engine optimization"
@@ -48,7 +49,6 @@ A few facts that matter before you try it:
 
 If you want the source material, Google publishes the full [Search Quality Rater Guidelines](https://static.googleusercontent.com/media/guidelines.raterhub.com/en//searchqualityevaluatorguidelines.pdf){:target="_blank" rel="noopener noreferrer"} as a public PDF, alongside its [guidance on helpful, people-first content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content){:target="_blank" rel="noopener noreferrer"}.
 
-permalink: /2026/10/20/qualityrater-herringbone-ai-tool-review-how-it-works.html
 ---
 
 ## How qualityrater.herringbone.ai Works in Three Steps
@@ -130,7 +130,6 @@ The tool leaned Moderately Meets but also put 53% on Highly Meets for the single
 
 A model can feel nervous about a topic while the evidence stays clean. That is exactly why the report separates what the model thinks from what the code can prove. When the two disagree, a human has to make the call.
 
-permalink: /2026/10/20/qualityrater-herringbone-ai-tool-review-how-it-works.html
 ---
 
 ## What This Means for Business Owners and Local Businesses
@@ -167,7 +166,6 @@ Treat the score as a trend line. If quality moves from Medium toward High after 
 4. **Know your YMYL level.** Health, money and safety topics are held to a higher standard. Read [what YMYL means in SEO](https://f9xr.org/articles/2026/09/14/what-is-ymyl-in-seo.html) if your site touches those areas.
 5. **Do not chase the tool, chase the reader.** The best rating comes from content that helps someone.
 
-permalink: /2026/10/20/qualityrater-herringbone-ai-tool-review-how-it-works.html
 ---
 
 ## Key Takeaways
@@ -188,7 +186,6 @@ A good quality check should make you slightly uncomfortable and a lot more usefu
 
 Run it on your most important page this week, fix the top two items under "Why not higher," and test again. If you would rather have a team handle the heavy lifting, F9XR Team supports businesses with website development, website redesign, local SEO and complete digital presence solutions, so your content and your site both earn the trust they deserve.
 
-permalink: /2026/10/20/qualityrater-herringbone-ai-tool-review-how-it-works.html
 ---
 
 ## How F9XR Team Can Help

@@ -7,6 +7,7 @@ image_width: 1200
 image_height: 630
 image_caption: "Nod is a free personal AI agent from n8n Labs that runs on your own Mac or Windows computer."
 date: 2026-11-16
+dateModified: 2026-11-16
 author: "F9XR Editorial Team"
 category: "AI Agents, Automation, Business Growth"
 permalink: /2026/11/16/n8n-nod-personal-ai-agent-business-growth.html

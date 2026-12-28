@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Free Business Directories to Boost Local SEO"
 description: "List your business on free business directories to boost local SEO, earn backlinks, and get found by more customers. Complete guide with practical tips."
@@ -6,7 +6,7 @@ image: "https://f9xr.org/articles/assets/post-images/f9xr-dic.webp"
 image_width: 1200
 image_height: 735
 date: 2026-07-29
-dateModified: 2026-07-30
+dateModified: 2026-12-28
 author: "F9XR Editorial Team"
 youtube_id: "nclSgwuT8sw"
 tags: [Local Citations, Local SEO, Link Building, Small Business Tech, Digital PR, F9XR]
@@ -62,7 +62,6 @@ Research shows that 67% of consumers check business directories weekly to find l
   <figcaption>Photo by <a href="https://unsplash.com/@drwmrk?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText" target="_blank" rel="noopener noreferrer">Andrew Stutesman</a> on <a href="https://unsplash.com/photos/l68Z6eF2peA?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText" target="_blank" rel="noopener noreferrer">Unsplash</a></figcaption>
 </figure>
 
-permalink: /2026/07/29/free-business-directories-guide.html
 ---
 
 ## Types of Business Directories You Should Know
@@ -149,7 +148,6 @@ F9XR Directories curates over 100 of these platforms in one place, organized by 
 <br><br>
 <a href="https://f9xr.org/directories" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:transparent; color:#3b82f6 !important; border:2px solid #3b82f6; padding:0.6em 1.5em; border-radius:8px; font-weight:600; text-decoration:none !important; transition:all 0.2s;" onmouseover="this.style.background='rgba(59,130,246,0.1)'" onmouseout="this.style.background='transparent'">Browse All Directories &rarr;</a>
 
-permalink: /2026/07/29/free-business-directories-guide.html
 ---
 
 ## How to Submit Your Business to Free Directories
@@ -229,7 +227,6 @@ Set a quarterly reminder to audit your top 10 directories and make sure everythi
 
 **Forgetting niche directories.** General directories are the foundation. But niche directories reach your specific audience with higher intent. A SaaS company gets more value from a G2 listing than from a general Yellow Pages listing.
 
-permalink: /2026/07/29/free-business-directories-guide.html
 ---
 
 ## How Directory Listings Help with AI Search
@@ -259,7 +256,6 @@ The same consistency, completeness, and authority signals that help you rank on 
 - Maintain and update your listings quarterly for best results
 - <a href="https://f9xr.org/directories/business-listing-sites.html" target="_blank" rel="noopener noreferrer">F9XR Directories</a> curates over 100 free platforms to simplify the process
 
-permalink: /2026/07/29/free-business-directories-guide.html
 ---
 
 ## Tired of Manual Citations?

@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Meta's Oct. 30 Terms: What Business Owners Must Know"
 description: "Meta's updated Commercial Terms start Oct. 30 and add a website crawling and AI training clause. See what changed and what to do before the deadline."
@@ -7,7 +7,7 @@ image_width: 1200
 image_height: 630
 image_caption: "Meta's updated Commercial Terms take effect on October 30, 2026, and add a clause covering website crawling and AI training."
 date: 2026-10-17
-dateModified: 2026-10-17
+dateModified: 2026-12-28
 author: "Mohammed Ahetasham Uddin"
 tags: [Meta Commercial Terms, Meta AI training, Meta Business Suite, Website crawling, robots.txt, AI crawlers, Facebook business accounts, Instagram marketing, Digital marketing news, Small business SEO]
 keywords: "Meta Commercial Terms, Meta Commercial Terms October 30 2026, Meta AI training website crawling, meta-externalagent robots.txt, Meta Business Suite terms, Meta Self-Serve Ad Terms, Facebook business account terms, block Meta crawler, Meta Muse"
@@ -49,7 +49,6 @@ Below we break down what is new, what is confirmed, what is still disputed, and 
 | What does Meta say? | A Meta spokesperson says the update is about pulling accurate product information and does not change how Meta crawls the web |
 | What are critics saying? | Legal experts told Nieman Lab the text as written could support much broader use, including AI training on publisher content |
 
-permalink: /2026/10/17/meta-commercial-terms-october-30-what-changed.html
 ---
 
 ## What Is New in Meta's Commercial Terms?
@@ -111,7 +110,6 @@ The experts also raised the possibility that Meta could argue its contract overr
 
 *Why a small business owner gave the story its start:* reports say a small publisher who spotted the notice in his Meta Business Suite dashboard tipped off Nieman Lab. These notices are easy to miss, which is exactly why it pays to know where they appear.
 
-permalink: /2026/10/17/meta-commercial-terms-october-30-what-changed.html
 ---
 
 ## Why This Matters Beyond News Publishers
@@ -213,7 +211,6 @@ If your business sells premium content, owns valuable research, or has contractu
 
 Take dated screenshots of your robots.txt, your terms page and your key content. Keep a note of when you reviewed Meta's terms. If a dispute ever comes up, records help.
 
-permalink: /2026/10/17/meta-commercial-terms-october-30-what-changed.html
 ---
 
 ## Smart Moves to Protect Your Visibility at the Same Time
@@ -241,7 +238,6 @@ It is tempting to react by blocking everything. Resist that urge. Being visible 
 | October 28, 2026 | Product browsing reportedly switches on for existing Meta ads |
 | October 30, 2026 | Updated Commercial Terms take effect |
 
-permalink: /2026/10/17/meta-commercial-terms-october-30-what-changed.html
 ---
 
 ## How F9XR Team Can Help You
@@ -271,7 +267,6 @@ If you want a second pair of eyes before October 30, start from our [contact pag
 - Diversify with your own website, email list and local SEO so no single platform controls your business.
 - If your content is high value or contractually sensitive, get legal advice.
 
-permalink: /2026/10/17/meta-commercial-terms-october-30-what-changed.html
 ---
 
 ## Conclusion
@@ -281,6 +276,8 @@ Meta's October 30 update is not the end of the world for small businesses, but i
 The sensible response is calm and practical. Know who controls your accounts, list the domains tied to them, tighten your robots.txt and bot rules, protect your most valuable content, and keep building channels you own. Revisit the situation after October 30, since Meta could clarify the language and regulators or courts may weigh in.
 
 If you would like help with any of it, F9XR Team supports businesses with website development, website redesign, local SEO and digital presence solutions, so your online presence stays strong whichever way the platforms move.
+
+Meta later edited the clause while the terms were still in preview, removing the word train while keeping the crawl permission. We covered that change in [Meta removes the train clause: what it means](https://f9xr.org/articles/2026/10/20/meta-removes-train-crawling-clause-what-it-means.html).
 
 ---
 

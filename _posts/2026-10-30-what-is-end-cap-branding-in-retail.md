@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "End-Cap Branding: The Aisle Spot That Sells for You"
 description: "End-cap branding turns the end of a retail aisle into your best salesperson. Learn how it works, what to feature, and how to measure results."
@@ -6,6 +6,7 @@ image: "https://f9xr.org/articles/assets/post-images/what-is-end-cap-branding-in
 image_width: 1200
 image_height: 630
 date: 2026-10-30
+dateModified: 2026-10-30
 author: "F9XR Editorial Team"
 tags: ["end cap branding", "end cap display", "retail merchandising", "in-store marketing", "visual merchandising", "retail marketing", "small business retail", "local SEO", "impulse buying", "point of purchase display"]
 keywords: "end-cap branding, what is end cap branding in retail, end cap display, endcap display, end-of-aisle display, retail merchandising, in-store marketing, point of purchase display, power wings, impulse buying, sales lift, digital end cap, retail display ideas, visual merchandising"

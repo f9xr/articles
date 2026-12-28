@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Competitor Research in 2026: Beat Rivals on Google and AI"
 description: "Learn how to do competitor research step by step: find real rivals, check keywords, reviews, backlinks and AI answers, then act on what you find."
@@ -6,6 +6,7 @@ image: "https://f9xr.org/articles/assets/post-images/2026-10-26-competitor-analy
 image_width: 1200
 image_height: 630
 date: 2026-10-26
+dateModified: 2026-12-28
 author: "F9XR Editorial Team"
 tags: [Competitor analysis, Competitor research, SEO strategy, Local SEO, Google Business Profile, Keyword gap analysis, AI search visibility, Answer Engine Optimization (AEO), Small business marketing, Digital presence]
 keywords: "competitor analysis, competitor research, SEO competitor analysis, local competitor analysis, keyword gap analysis, Google Business Profile audit, AI search visibility, share of voice, map pack"
@@ -140,7 +141,7 @@ Rankings bring people in, but the website decides whether they become customers.
 - Whether pricing, service areas, and hours are easy to find
 - Whether trust signals are visible: reviews, certifications, real photos, an About page with real people
 
-Then do the same for your own website, honestly. If a rival's site is easier to use, you've found a conversion gap, and that's often cheaper to fix than a ranking gap. If your site feels dated, that's a website redesign question as much as an SEO one.
+Then do the same review for your own website. If a rival's site is easier to use, you've found a conversion gap, and that's often cheaper to fix than a ranking gap. If your site feels dated, that's a website redesign question as much as an SEO one.
 
 ## Step 7: Local Competitor Analysis (Essential for Local Businesses)
 
@@ -176,7 +177,7 @@ For more on winning this space, read our guide on [ranking number 1 on Google Ma
 
 ## Step 8: Check Who AI Tools Recommend
 
-This is the step most guides still skip, and it's where many small businesses are quietly losing ground. People now ask AI tools for recommendations, and those tools often name a handful of businesses and cite a few sources.
+This is the step many guides still skip, and it's where small businesses are quietly losing ground. People now ask AI tools for recommendations, and those tools often name a handful of businesses and cite a few sources.
 
 ### A simple manual test (free)
 
@@ -194,7 +195,7 @@ This is the step most guides still skip, and it's where many small businesses ar
 
 ### Paid tracking tools
 
-If you want this on autopilot, several platforms now track AI visibility. Semrush's AI Visibility Toolkit, for example, [compares your brand with up to four competitor domains](https://www.semrush.com/kb/1598-competitor-research-report), shows where rivals are mentioned and you aren't, and flags cited sources you're missing. Ahrefs, Profound, and others offer similar benchmarking. Features and pricing change often, so check each vendor's current plans before you buy.
+If you want this on autopilot, several platforms now track AI visibility. Semrush's AI Visibility Toolkit, for example, [compares your brand with up to four competitor domains](https://www.semrush.com/kb/1598-competitor-research-report), shows where rivals are mentioned and you aren't, and flags cited sources you're missing. Ahrefs, Profound, and others offer similar benchmarking. Features and pricing change often, so check each vendor's current plans before you buy. Microsoft's [Topics Portfolio in Bing Webmaster Tools](https://f9xr.org/articles/2026/10/14/bing-topics-portfolio-beta-ai-performance.html) is another free option if you want to see which topics your site is cited for and where competitors are gaining.
 
 Our guides on [how AI picks local businesses](https://f9xr.org/articles/2026/08/16/how-ai-picks-local-businesses-2026.html) and [monitoring AI search trends](https://f9xr.org/articles/2026/08/26/monitor-ai-search-trends-boost-visibility-citations.html) go deeper on this.
 

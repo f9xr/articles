@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Editorial Policy Page: The Quiet Trust Booster for E-E-A-T"
 description: "Learn what an editorial policy page is, what to include, and how it strengthens E-E-A-T and trust for your business website, with a simple checklist."
@@ -6,7 +6,7 @@ image: "https://f9xr.org/articles/assets/post-images/editorial-policy-page-eeat-
 image_width: 1200
 image_height: 630
 date: 2026-10-05
-dateModified: 2026-10-05
+dateModified: 2026-12-28
 author: "F9XR Editorial Team"
 tags: [editorial policy page, E-E-A-T, trust signals, SEO for small business, answer engine optimization, local SEO, content credibility, website trust, Google quality guidelines, AI content disclosure]
 keywords: "editorial policy page, E-E-A-T, trust signals, content credibility, editorial standards, fact-checking policy, author transparency, AI content disclosure, YMYL, local SEO"
@@ -67,12 +67,13 @@ Many owners confuse these pages. They do different jobs, and the best sites have
 
 If you only have time for one new page this month, start with the editorial policy. It links naturally to everything else in that table.
 
-permalink: /2026/10/05/editorial-policy-page-eeat-guide.html
+Depending on where you operate, you may also need an [imprint page with company registration details](https://f9xr.org/articles/2026/11/24/what-is-an-imprint-page-who-needs-one.html), which serves a similar trust role for legal disclosure in countries such as Germany.
+
 ---
 
 ## E-E-A-T in 60 Seconds
 
-Before we connect the dots, a quick refresher. E-E-A-T stands for **Experience, Expertise, Authoritativeness, and Trust**. Google's Search Quality Rater Guidelines use it to describe what a high-quality page looks like.
+Before we connect the dots, a quick refresher. E-E-A-T stands for **Experience, Expertise, Authoritativeness, and Trust**. Google's [Search Quality Rater Guidelines](https://guidelines.raterhub.com/searchqualityevaluatorguidelines.pdf){:target="_blank" rel="noopener noreferrer"} use it to describe what a high-quality page looks like.
 
 A few facts worth knowing:
 
@@ -130,14 +131,13 @@ Our guide on [how to increase your website trust score](https://f9xr.org/article
 | **Authoritativeness** | Reliable sourcing standards | "We prefer official documentation and primary research." |
 | **Trust** | Accuracy checks, AI disclosure, corrections | "Report an error and we reply within 2 working days." |
 
-permalink: /2026/10/05/editorial-policy-page-eeat-guide.html
 ---
 
 ## Does an Editorial Policy Page Help SEO and AI Search?
 
 Be practical about this and avoid hype.
 
-**For Google Search:** Google has said its systems prioritize helpful, reliable, people-first content, and its self-assessment guidance asks whether readers can find clear sourcing, evidence of expertise, and background about the author or the site. An editorial policy page answers those questions in one place. It is a supporting signal, not a ranking button.
+**For Google Search:** Google has said its systems prioritize [helpful, reliable, people-first content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content){:target="_blank" rel="noopener noreferrer"}, and its self-assessment guidance asks whether readers can find clear sourcing, evidence of expertise, and background about the author or the site. An editorial policy page answers those questions in one place. It is a supporting signal, not a ranking button.
 
 **For AI search engines:** Tools such as ChatGPT, Gemini, Claude, and Perplexity do not publish a checklist for choosing which pages to cite, so nobody can promise you a citation. What we can say is that answer engines work better with content that is easy to verify: clear authorship, named sources, visible update dates, and consistent facts across your site. A well-written policy page makes your site look like a source that is safe to quote. It also gives AI systems a clean, factual page to read when they are trying to understand who you are and how you work.
 
@@ -162,7 +162,6 @@ Notice what this example does well. It is specific. It uses numbers and timeline
 
 You do not need a four-stage pipeline if you run a flower shop. You do need honest, specific statements you can actually keep.
 
-permalink: /2026/10/05/editorial-policy-page-eeat-guide.html
 ---
 
 ## What to Include in Your Editorial Policy Page
@@ -241,7 +240,6 @@ Contact
 Last reviewed: [Date]
 ```
 
-permalink: /2026/10/05/editorial-policy-page-eeat-guide.html
 ---
 
 ## How to Publish Your Editorial Policy Page: Step by Step
@@ -277,7 +275,6 @@ Here is a simple example of the schema snippet:
 - **Being vague about AI.** Readers and platforms are becoming less tolerant of unclear AI use. Say what you actually do.
 - **Treating it as a one-time SEO trick.** The page only works when your real process matches the words.
 
-permalink: /2026/10/05/editorial-policy-page-eeat-guide.html
 ---
 
 ## Special Note for YMYL Businesses
@@ -309,7 +306,6 @@ Here is how F9XR Team can support you:
 
 You can see everything we do on our [services page](https://f9xr.org/pages/services.html), or reach us through the [contact page](https://f9xr.org/articles/press/contact.html).
 
-permalink: /2026/10/05/editorial-policy-page-eeat-guide.html
 ---
 
 ## Key Takeaways

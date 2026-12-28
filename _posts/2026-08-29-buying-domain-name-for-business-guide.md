@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Buying a Domain Name for Your Business? Read This First"
 description: "Buying a domain for your business? Learn the naming, extension, and SEO rules that actually matter before you check out, and set your website up to grow."
@@ -6,7 +6,7 @@ image: "https://f9xr.org/articles/assets/post-images/buying-domain-name-for-busi
 image_width: 1200
 image_height: 630
 date: 2026-08-29
-dateModified: 2026-08-29
+dateModified: 2026-12-28
 author: "F9XR Editorial Team"
 tags: [Domain Names, Small Business Tech, Local SEO, Web Development, F9XR]
 keywords: "buying a domain name, domain name for business, how to choose a domain name, domain extension guide, startup branding, small business SEO, website setup checklist, domain history check, local SEO"
@@ -36,7 +36,6 @@ A domain name is not just a web address. It is your email address, your brand's 
 
 Get the domain wrong and you inherit problems quietly, for years. A confusing name loses referral traffic when people mishear it. A domain with a spammy history can hold back your rankings before you publish a single page. A name that is hard to spell costs you paid ad clicks every single month.
 
-permalink: /2026/08/29/buying-domain-name-for-business-guide.html
 ---
 
 ## Step 1: Match the Domain to Your Brand, Not Just a Keyword
@@ -69,7 +68,6 @@ The extension, or top-level domain (TLD), affects trust, memorability, and in so
 
 **Practical rule of thumb:** if your business serves a general or national audience, chase the .com even if it costs more or takes longer to negotiate. If you are a local business, a matching country-code domain paired with [strong local SEO signals](https://f9xr.org/articles/2026/08/16/how-ai-picks-local-businesses-2026.html) can help reinforce geographic relevance.
 
-permalink: /2026/08/29/buying-domain-name-for-business-guide.html
 ---
 
 ## Step 3: Check the Domain's History Before You Buy
@@ -98,7 +96,6 @@ Once you settle on a name, do not just buy the one extension you plan to use. At
 
 This is also where many businesses discover their ideal name is trademarked in their industry. That is far cheaper to find out now than after printing signage. You can run a quick check through the [USPTO trademark search](https://tmsearch.uspto.gov/search/search-information){:target="_blank" rel="noopener noreferrer"}.
 
-permalink: /2026/08/29/buying-domain-name-for-business-guide.html
 ---
 
 ## Step 5: Understand How Your Domain Affects SEO and AI Search Visibility
@@ -114,6 +111,8 @@ Practical SEO factors tied to your domain choice:
 
 Getting the technical setup right is where websites either compound or waste the advantage of a good domain. If you are not confident in the site structure, secure hosting, or on-page foundation, this is exactly the area where an agency that handles [website development and technical SEO](https://f9xr.org/pages/services.html){:target="_blank" rel="noopener noreferrer"} can keep things search-ready from day one.
 
+If you already own a domain, changing it later is possible, but it takes planning. Our own [move from f9xr.github.io to f9xr.org](https://f9xr.org/articles/2026/09/16/f9xr-domain-shift-to-f9xr-org.html) covers what a domain shift involves in practice.
+
 ---
 
 ## Common Domain Buying Mistakes to Avoid
@@ -124,7 +123,6 @@ Getting the technical setup right is where websites either compound or waste the
 - Using a name too close to a competitor's, which risks both customer confusion and legal disputes
 - Overcomplicating the name with hyphens, numbers, or unnecessary keywords
 
-permalink: /2026/08/29/buying-domain-name-for-business-guide.html
 ---
 
 ## Key Takeaways

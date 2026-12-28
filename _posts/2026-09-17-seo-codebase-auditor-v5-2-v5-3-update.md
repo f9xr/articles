@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "SEO Codebase Auditor v5.2 & v5.3: What Changed"
 description: "The free SEO Codebase Auditor skill adds YMYL audits, Google spam policy checks, AI crawler governance, and sharper local, international, and shopping checks."
@@ -6,7 +6,7 @@ image: "https://f9xr.org/articles/assets/post-images/seo-codebase-auditor-v5-2-v
 image_width: 1200
 image_height: 630
 date: 2026-09-17
-dateModified: 2026-09-17
+dateModified: 2026-12-28
 author: "F9XR Editorial Team"
 tags: [SEO Codebase Auditor, Technical SEO, YMYL, E-E-A-T, AI Crawlers, Google Spam Policy, Local SEO, International SEO, Merchant Center, F9XR]
 keywords: "SEO Codebase Auditor, YMYL audit, E-E-A-T, Google spam policy, AI crawler governance, robots.txt, hreflang, Merchant Center feed, local SEO, international SEO"
@@ -120,7 +120,7 @@ The last one is the only Critical tier in the category. [Google's spam policies]
 
 Pillar 7 gains a people-first content self-assessment that mirrors Google's framework. Four questions in essence: is this content made to help people, does it demonstrate first-hand expertise, is it useful to your audience, and would visitors be satisfied if your site didn't rank? The skill flags any page that fails the test.
 
-It also adds Google Discover eligibility checks. Discover rewards titles that are click-worthy without being clickbait, high-res 16:9 images at 1200px or wider, fresh people-first content, and a steady publishing cadence. The audience here is a browser, not a searcher, and the skill now evaluates pages against that specific bar.
+It also adds Google Discover eligibility checks. Discover rewards titles that are click-worthy without being clickbait, high-res 16:9 images at 1200px or wider, fresh people-first content, and a steady publishing cadence. The audience here is a browser, not a searcher, and the skill now evaluates pages against that specific bar. That bar applies to organic Discover placement, not to paid ads. If you have ever wondered whether a [Google Discover ad keeps your site in the feed permanently](https://f9xr.org/articles/2026/08/27/google-discover-ads-permanent-placement.html), the answer is no, because paid placement and organic placement run on separate systems.
 
 ### AI crawler governance in Pillar 9
 

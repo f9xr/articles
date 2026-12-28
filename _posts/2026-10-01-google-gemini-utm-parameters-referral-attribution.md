@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Gemini Now Tags Its Links With UTMs: Track AI Traffic"
 description: "Google Gemini now adds UTM parameters to outgoing links. See what changed, what is still unclear, and how to track Gemini traffic in GA4."
@@ -9,7 +9,7 @@ image_caption: "A tagged citation is proof of a click. It is not proof of a conv
 youtube_id: "Fl5OcKM22Ro"
 video_duration: "PT13M29S"
 date: 2026-10-01
-dateModified: 2026-10-01
+dateModified: 2026-12-28
 author: "Mohammed Ahetasham Uddin"
 tags: [Gemini UTM parameters, AI referral tracking, GA4 attribution, ChatGPT traffic, AI search analytics, UTM tracking, Google Analytics 4, AI visibility, AI SEO, GA4 reports]
 keywords: "gemini utm parameters, ai referral tracking, ga4 ai assistant channel, chatgpt utm source, ai traffic attribution, utm tracking in ga4, google analytics 4 ai traffic"
@@ -111,13 +111,20 @@ The tagging confirms AI referrals exist and can be counted. It says nothing abou
 
 The number worth watching first is referred conversions per thousand cited pages, measured against what that same content costs to produce and maintain. [How to report AI conversions across channels in GA4](https://f9xr.org/articles/2026/09/30/google-analytics-app-conversions-cross-channel-reports.html) covers the reporting side of that comparison.
 
-## The Honest Position
+## Key Takeaways
+
+- Gemini now adds UTM parameters to outbound links, so tagged AI referrals can appear in the AI Assistant channel in GA4.
+- Use `Page location` to inspect campaign parameters; the landing page report can miss or double count them.
+- Mobile apps and some assistant surfaces strip the tags, so treat the data as a partial sample.
+- Use the data to measure AI referral trends and conversions, not to justify a new budget line yet.
+
+## Conclusion: The Honest Position
 
 Gemini tagging its links closes a measurement gap that has been open for two years. You can now report AI referral traffic through the `AI Assistant` channel, and you can verify individual parameters using `Page location` instead of the landing page report.
 
 What it still cannot give you is a clean, complete count. Mobile apps and assistant surfaces strip the tags, so tagged sessions are a partial sample. That is enough to establish the trend and start measuring conversion. It is not enough to size a market or move budget on its own.
 
-Treat this as instrumentation, not as a growth channel. Fix the reporting this month, run it for a quarter, and let the conversion data make the argument for the investment.
+Treat this as instrumentation, not as a growth channel. Fix the reporting this month, run it for a quarter, and let the conversion data make the argument for the investment. If you later want to test whether a campaign actually caused a lift instead of merely correlating with one, Google's [Meridian GeoX incremental measurement tool](https://f9xr.org/articles/2026/09/10/google-meridian-geox-global-launch.html) is the next step up from referral tagging.
 
 ## Sources
 

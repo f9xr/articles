@@ -7,6 +7,7 @@ image_width: 1200
 image_height: 630
 image_caption: "Business owner reviewing a website traffic graph on a laptop."
 date: 2026-11-12
+dateModified: 2026-11-12
 author: "Mohammed Ahetasham Uddin"
 category: "SEO News, Google Algorithm, Core Update"
 permalink: /2026/11/12/google-november-2026-core-update-what-changed-recover.html

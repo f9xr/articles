@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Is Your Content Low Effort? What Google Looks For in 2026"
 description: "Google just spelled out what low effort content means. Learn the four tests, the red flags, and a simple fix plan for small business websites."
@@ -6,6 +6,7 @@ image: "https://f9xr.org/articles/assets/post-images/what-is-low-effort-content-
 image_width: 1200
 image_height: 630
 date: 2026-10-27
+dateModified: 2026-10-27
 author: "F9XR Editorial Team"
 tags: ["low effort content", "Google content quality", "scaled content abuse", "helpful content", "Search Quality Rater Guidelines", "E-E-A-T", "AI content SEO", "local SEO", "small business SEO", "content audit"]
 keywords: "low effort content, what is low effort content for Google, Google helpful content update October 2026, scaled content abuse, Search Quality Rater Guidelines, people-first content, main content, E-E-A-T, AI generated content and SEO, thin content, content audit, local SEO content"

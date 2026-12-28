@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Block AI Crawlers on Your Site: Full 2026 Guide"
 description: "Learn exactly how to block AI crawlers like GPTBot, ClaudeBot, and CCBot using robots.txt, server rules, and meta tags, step by step."
@@ -6,7 +6,7 @@ image: "https://f9xr.org/articles/assets/post-images/2026-09-04-block-ai-crawler
 image_width: 1200
 image_height: 630
 date: 2026-09-04
-dateModified: 2026-09-04
+dateModified: 2026-12-28
 author: "Masna Sudhir"
 tags: [Block AI Crawlers, Robots.txt Guide, GPTBot Blocking, AI Web Scraping, Technical SEO, Website Security, AI Search Visibility, Cloudflare Bot Management, Server Configuration SEO, Small Business Website Protection]
 keywords: "block AI crawlers, GPTBot blocking, robots.txt AI bots, AI web scraping, ClaudeBot blocking, server-level bot blocking, Cloudflare AI bots, technical SEO 2026"
@@ -44,7 +44,6 @@ The tension here is real, though. Some AI crawlers, particularly ones tied to li
 
 We'll cover that distinction clearly below so you can make a deliberate choice, not a blanket one.
 
-permalink: /2026/09/04/block-ai-crawlers-on-your-site.html
 ---
 
 ## Step 1: Know Which AI Crawlers Actually Exist
@@ -169,7 +168,6 @@ This lets AI crawlers access your general marketing pages (good for AI discovera
 
 robots.txt changes typically take effect the next time a crawler revisits your site. That can range from a few hours to a few weeks depending on the crawler's revisit frequency.
 
-permalink: /2026/09/04/block-ai-crawlers-on-your-site.html
 ---
 
 ## Step 3: Server-Level Blocking (For Bots That Ignore robots.txt)
@@ -236,7 +234,6 @@ Some platforms also recognize a more specific directive:
 
 These tags are useful for CMS platforms where editing robots.txt or server config isn't straightforward, but they should be treated as a supplement to, not a replacement for, robots.txt and server-level rules. OpenAI's [official documentation on GPTBot](https://developers.openai.com/api/docs/bots){:target="_blank" rel="noopener noreferrer"} confirms that robots.txt is their primary mechanism for crawl control.
 
-permalink: /2026/09/04/block-ai-crawlers-on-your-site.html
 ---
 
 ## Step 5: Verify Your Blocks Are Actually Working
@@ -267,7 +264,6 @@ Setting the rules is only half the job. You need to confirm they're being enforc
 
 For most local businesses and startups actively trying to grow visibility, including through the [Search Everywhere Optimization](https://f9xr.org/articles/2026/08/14/search-everywhere-optimization-youtube-google-seo.html) strategies we've covered previously, blocking training bots while allowing retrieval and answer bots tends to be the balanced approach. It protects your original content from uncredited training use without cutting yourself out of AI-driven discovery.
 
-permalink: /2026/09/04/block-ai-crawlers-on-your-site.html
 ---
 
 ## Common Mistakes When Blocking AI Crawlers
@@ -298,7 +294,6 @@ At F9XR Team, we treat crawler management as part of a broader [technical SEO an
 
 This kind of technical configuration work sits alongside the [website development](https://f9xr.org/services/we-do-for-you.html) and [local SEO services](https://f9xr.org/services/google-business-optimization.html) we provide, because a site's crawler settings, server configuration, and search strategy all need to work together, not be managed in isolated silos.
 
-permalink: /2026/09/04/block-ai-crawlers-on-your-site.html
 ---
 
 ## Key Takeaways

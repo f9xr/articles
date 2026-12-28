@@ -7,6 +7,7 @@ image_width: 1200
 image_height: 630
 image_caption: "Yahoo Scout became the first commercial licensee of the Internet Licensing Collective on November 12, 2026."
 date: 2026-11-14
+dateModified: 2026-11-14
 author: "F9XR Editorial Team"
 category: "AI Search, AEO, Publisher Licensing"
 permalink: /2026/11/14/yahoo-scout-ilc-pay-publishers-ai-answers.html

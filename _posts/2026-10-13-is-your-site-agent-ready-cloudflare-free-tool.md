@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Is Your Site Agent-Ready? Cloudflare's Free Check"
 description: "Is your site ready for AI agents? Cloudflare's free tool checks robots.txt, MCP, OAuth, and more. See what it tests and how to fix your score."
@@ -6,7 +6,7 @@ image: "https://f9xr.org/articles/assets/post-images/is-your-site-agent-ready-cl
 image_width: 1200
 image_height: 630
 date: 2026-10-13
-dateModified: 2026-10-13
+dateModified: 2026-12-28
 author: "Masna Sudhir"
 tags: [Agent Readiness, AI Agents, Cloudflare, Model Context Protocol, AEO, robots.txt, Agentic Commerce, OAuth, AI Search Optimization, Digital Presence]
 keywords: "is it agent ready, agent readiness, cloudflare agent ready tool, model context protocol, MCP, agentic commerce, markdown negotiation, robots.txt for AI"
@@ -48,7 +48,6 @@ An **agent** is software that plans a sequence of steps and uses tools to carry 
 
 That framing matters, because the scan is narrow on purpose. Cloudflare built it around a specific job: can an automated buyer get in, understand the page, and complete a task. If you want the wider picture of how that fits into search and citation, our [AI visibility optimization service](https://f9xr.org/services/ai-visibility-optimization.html) page covers the full stack.
 
-permalink: /2026/10/13/is-your-site-agent-ready-cloudflare-free-tool.html
 ---
 
 ## Why Agent Readiness Matters When You Sell Files
@@ -111,7 +110,6 @@ Agentic commerce is the ability of an agent to complete a commercial transaction
 
 Score well here and you are set up for what some call headless commerce, where the storefront is not a page someone visits but an interface an agent calls. Score poorly and you are a window shopper in a market that increasingly buys through APIs.
 
-permalink: /2026/10/13/is-your-site-agent-ready-cloudflare-free-tool.html
 ---
 
 ## A Worked Example: One File Sale Through an Agent
@@ -146,7 +144,6 @@ That last step is the one people skip. For a file seller, MCP and agentic commer
 
 If you want to know which of these standards your specific stack already supports, a technical partner can save you the guesswork. We wrote about the same readiness mindset in the [steps to make your business site visible to AI](https://f9xr.org/articles/2026/08/14/steps-make-business-site-visible-to-ai.html), and the logic carries over cleanly.
 
-permalink: /2026/10/13/is-your-site-agent-ready-cloudflare-free-tool.html
 ---
 
 ## How to Read a Failing Score
@@ -166,6 +163,8 @@ Start at the top and work down. The first two are quick and cover most of the tr
 
 One caution on the numbers. Track agent visits separately in your analytics, because a bot hit and a human hit pull from the same pool and you will misread a spike either way. Label the traffic before you judge it.
 
+Some sites are also starting to set their own terms. [United Airlines now requires AI agents to get written permission](https://f9xr.org/articles/2026/11/15/united-airlines-ai-agents-ask-permission-search-indexing.html) before they search, book, or manage a trip on its website, which shows why clear agent policies are becoming part of readiness.
+
 ---
 
 ## Key Takeaways
@@ -177,7 +176,6 @@ One caution on the numbers. Track agent visits separately in your analytics, bec
 - Fix in revenue order: quick files first, commerce layer last, unless commerce is your whole business.
 - Agent readiness and Google SEO overlap but are not the same. Do both.
 
-permalink: /2026/10/13/is-your-site-agent-ready-cloudflare-free-tool.html
 ---
 
 ## Conclusion

@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Reddit's ChatGPT Citation Drop: What Happened & Why"
 description: "Reddit's ChatGPT citation share collapsed 86% in August 2026. Here's what happened, why it matters, and what it means for your AI search strategy."
@@ -6,7 +6,7 @@ image: "https://f9xr.org/articles/assets/post-images/reddit-chatgpt-citation-dro
 image_width: 1200
 image_height: 630
 date: 2026-08-21
-dateModified: 2026-08-21
+dateModified: 2026-12-28
 author: "Mohammed Ahetasham Uddin"
 tags: [AI search visibility, ChatGPT Search, GEO, AI Overviews, AEO, Content Marketing, SEO Strategy]
 keywords: "reddit chatgpt citations, chatgpt search citations, generative engine optimization, GEO strategy, AI search visibility, AI citations, AI Overviews, answer engine optimization"
@@ -78,7 +78,6 @@ This strongly suggests the change is specific to how ChatGPT itself selects and 
 | Google AI Mode decline, same period | Roughly 30% relative decline (gradual) |
 | Confirmed root cause | Not officially confirmed |
 
-permalink: /2026/08/21/reddit-chatgpt-citation-drop.html
 ---
 
 ## Why Did This Happen? What We Know and What We Don't
@@ -106,7 +105,6 @@ Reddit's own communications team has downplayed the significance of this shift f
 
 There's also useful historical context here. This isn't the first time this exact metric has moved markets. Reddit's stock fell sharply last October amid concerns about slowing user growth alongside earlier Promptwatch data showing a steep drop in ChatGPT citations at that time too. Notably, this latest citation collapse happened the same week Reddit joined the S&P 500, according to Forbes' reporting, a reminder that a single AI platform's citation behavior and a company's broader business fundamentals don't always move in lockstep.
 
-permalink: /2026/08/21/reddit-chatgpt-citation-drop.html
 ---
 
 ## Why This Matters Even If Your Business Has Nothing to Do With Reddit
@@ -159,7 +157,6 @@ If you notice your own citation share dropping inside a specific AI platform, ch
 
 Since AI search citation behavior remains this volatile and this opaque, strong, fundamentally sound SEO continues to be the most stable long-term foundation, regardless of which AI platform is currently favoring which sources. Our guide on [making your business site visible to AI](https://f9xr.org/articles/2026/08/14/steps-make-business-site-visible-to-ai.html) breaks down the fundamentals that carry across both traditional and generative search.
 
-permalink: /2026/08/21/reddit-chatgpt-citation-drop.html
 ---
 
 ## What This Means for Local Businesses and Startups
@@ -186,7 +183,6 @@ The F9XR Team helps business owners, startups, and local businesses build a resi
 
 If you're not sure how your business currently shows up across AI search platforms, or whether your visibility strategy is too concentrated on any one of them, that's exactly the kind of audit worth running now, before the next unexplained shift happens.
 
-permalink: /2026/08/21/reddit-chatgpt-citation-drop.html
 ---
 
 ## Key Takeaways

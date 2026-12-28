@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Discord Chats Are Coming to Google: Is Your Brand Ready?"
 description: "Discord puts Discoverable Server pages on Google from Nov 16 and public messages in search from mid-December. Here is what business owners should do now."
@@ -7,6 +7,7 @@ image_width: 1600
 image_height: 900
 image_credit: "Image: Discord"
 date: 2026-11-01
+dateModified: 2026-11-01
 author: "Mohammed Ahetasham Uddin"
 tags: ["Discord Discoverable Servers", "Discord on Google", "Server Web Pages", "Google Search News", "Community SEO", "User Generated Content", "AI Search Visibility", "Local SEO", "Digital Presence", "Online Privacy"]
 keywords: "Discord Discoverable Servers on Google, Discord Server Web Pages, Discord messages searchable on Google, Discord opt out setting, Discoverable Server indexing, community-led SEO, user-generated content SEO, AI search citations, brand mentions, local SEO, digital presence, zero-click search, answer engine optimization"

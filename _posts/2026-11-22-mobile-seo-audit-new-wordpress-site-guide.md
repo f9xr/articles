@@ -3,6 +3,7 @@ layout: post
 title: How to Do a Full-Scale Mobile SEO Audit for Your New WordPress Site
 description: "Launching a new WordPress site? Follow this full mobile SEO audit: indexing, Core Web Vitals, content parity, UX and local checks, step by step."
 date: 2026-11-22
+dateModified: 2026-12-28
 author: "F9XR Editorial Team"
 category: "WordPress, SEO, Technical SEO"
 permalink: /2026/11/22/mobile-seo-audit-new-wordpress-site-guide.html
@@ -15,7 +16,7 @@ image_height: 630
 
 ## Why Mobile SEO Matters for a New WordPress Site
 
-Google uses the mobile version of your content, crawled with its smartphone agent, for indexing and ranking. That's called **mobile-first indexing**. If your mobile page is thinner, slower or broken compared to desktop, that weaker version is what Google evaluates.
+Google uses the mobile version of your content, crawled with its smartphone agent, for indexing and ranking. That's called **[mobile-first indexing](https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing){:target="_blank" rel="noopener noreferrer"}**. If your mobile page is thinner, slower or broken compared to desktop, that weaker version is what Google evaluates.
 
 A new site has one big advantage here: you have no old mistakes to untangle. But you also have no history, so you can't afford technical problems that keep Google from understanding the site in the first place.
 
@@ -58,7 +59,7 @@ Google retired its Mobile-Friendly Test and the Mobile Usability report in Decem
 
 1. **Verify your site in Google Search Console.** A domain property is the cleanest option because it covers all versions of your URL.
 2. **Install analytics** and check your device split once you have traffic.
-3. **Take a baseline.** Run PageSpeed Insights on your homepage, your top service page and one blog post. Save the scores and screenshots so you can show improvement later.
+3. **Take a baseline.** Run [PageSpeed Insights](https://pagespeed.web.dev/){:target="_blank" rel="noopener noreferrer"} on your homepage, your top service page and one blog post. Save the scores and screenshots so you can show improvement later.
 4. **Make a copy or backup** before you change anything. Plugins and settings can interact in surprising ways.
 
 ## Phase 1: Indexing and Crawl Access

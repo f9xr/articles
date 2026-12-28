@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Google Favicons Broken in Search: What's Happening"
 description: "Google confirmed a bug causing broken favicons in Search results this August 2026. Here's what happened, why it matters, and what to do."
@@ -7,7 +7,7 @@ image_width: 1200
 image_height: 630
 image_caption: "Google is rolling out a fix for broken favicons in search results, August 2026."
 date: 2026-08-22
-dateModified: 2026-08-22
+dateModified: 2026-12-28
 author: "Mohammed Ahetasham Uddin"
 tags: [Google Search Updates, Technical SEO, Search Console, Digital PR, Local SEO]
 keywords: "google broken favicons, favicon missing from google search, gray globe icon google search, google search bug august 2026, google favicon requirements, favicon seo troubleshooting"
@@ -76,7 +76,6 @@ As of the most recent reporting, the picture is mixed. Some previously broken ex
 | Aug 21, 2026 | Google's Rajan Patel confirms a Google-side bug, says a fix is in progress |
 | Ongoing | Some sites recovering, others including LinkedIn still affected |
 
-permalink: /2026/08/22/google-broken-favicons-search-august-2026.html
 ---
 
 ## What the Broken Favicon Actually Looks Like
@@ -108,7 +107,6 @@ A missing favicon, swapped for a generic globe, can subtly read as less polished
 
 Favicons show up not just in organic listings but across other Google surfaces too, including certain ad placements and various search features. Losing consistency there fragments the brand experience across every way people encounter your site through Google, which is the same problem that makes [consistency audits valuable for SEO, AEO, and GEO](https://f9xr.org/articles/2026/08/13/consistency-audits-seo-aeo-geo.html).
 
-permalink: /2026/08/22/google-broken-favicons-search-august-2026.html
 ---
 
 ## Is This Bug Affecting Your Rankings?
@@ -166,7 +164,6 @@ Google has acknowledged the bug and is working on it, so periodic monitoring of 
 
 Google Search Central's official accounts and the [Search Status Dashboard](https://status.search.google.com/){:target="_blank" rel="noopener noreferrer"} are the most reliable places to confirm when this issue is fully resolved.
 
-permalink: /2026/08/22/google-broken-favicons-search-august-2026.html
 ---
 
 ## Common Reasons Favicons Break Beyond This Bug
@@ -193,7 +190,6 @@ Use it as a prompt anyway. If you've never verified your favicon meets Google's 
 
 For startups building recognition from scratch, getting favicon fundamentals right early, correct sizing, proper HTML implementation, stable URL, means one less thing to troubleshoot later as your search visibility grows.
 
-permalink: /2026/08/22/google-broken-favicons-search-august-2026.html
 ---
 
 ## How the F9XR Team Can Help
@@ -221,7 +217,6 @@ If you've noticed your favicon missing in search results and aren't sure whether
 * Verify your favicon against Google's specifications while waiting, but don't swap out an already-correct favicon file in response to this bug.
 * Favicons carry more weight than their size suggests, so this is a good moment to check your own setup even if you weren't affected.
 
-permalink: /2026/08/22/google-broken-favicons-search-august-2026.html
 ---
 
 ## Conclusion

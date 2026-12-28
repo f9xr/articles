@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 code: true
 title: "Essential Txt Files for SEO, AEO & GEO in 2026"
@@ -8,7 +8,7 @@ image_width: 1200
 image_height: 630
 image_credit: "Photo by <a href=\"https://unsplash.com/@cgower?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText\" target=\"_blank\" rel=\"noopener noreferrer\">Christopher Gower</a> on <a href=\"https://unsplash.com/photos/a-macbook-with-lines-of-code-on-its-screen-on-a-busy-desk-m_HRfLhgABo?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
 date: 2026-08-08
-dateModified: 2026-08-08
+dateModified: 2026-12-28
 author: "F9XR Editorial Team"
 tags: [Essential Site Files, AEO, GEO, AI search visibility, Technical SEO, Local SEO, Website Audits]
 keywords: "essential txt files, robots.txt, llms.txt, security.txt, humans.txt, sitemap.xml, ai.txt, AEO optimization, generative engine optimization, AI search visibility, website codebase SEO, local business SEO"
@@ -61,6 +61,8 @@ The oldest and still one of the most important files on this list. As [Google's 
 **Why it matters for SEO:** a missing or misconfigured robots.txt can accidentally block search engines from crawling important pages, or waste crawl budget on pages that don't need indexing.
 
 **Why it matters for AEO and GEO:** many AI crawlers, including those used by OpenAI, Anthropic, and Perplexity, respect robots.txt directives too. If you want your content discoverable by these tools, your robots.txt needs to explicitly avoid blocking their user agents.
+
+For a practical look at the mistakes that cause real damage, our breakdown of [Google's robots.txt video guidance](https://f9xr.org/articles/2026/10/23/google-robots-txt-video-what-site-owners-should-know.html) covers the habits that keep the file simple and safe.
 
 **Basic example:**
 

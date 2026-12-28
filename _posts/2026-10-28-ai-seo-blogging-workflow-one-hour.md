@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "The 1 Hour AI Blog Workflow That Still Sounds Human"
 description: "A practical 6 step AI blogging workflow for business owners: nail intent, research, brief, voice, draft, publish. Fast, but still sounds like you."
@@ -6,6 +6,7 @@ image: "https://f9xr.org/articles/assets/post-images/2026-10-28-ai-seo-blogging-
 image_width: 1200
 image_height: 630
 date: 2026-10-28
+dateModified: 2026-10-28
 author: "F9XR Editorial Team"
 tags: [AI SEO workflow, AI blogging, search intent, content brief, voice profile, blog writing process, content repurposing, on-page SEO, Google Search Console, small business SEO]
 keywords: "AI SEO blogging workflow, how to write SEO blog posts with AI, search intent, content brief, semantic keywords, voice profile, AI content writing, blog post template, on-page SEO, internal linking, Google Search Console indexing, content repurposing, people-first content"

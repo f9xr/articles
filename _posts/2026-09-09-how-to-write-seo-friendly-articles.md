@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "How to Write SEO Articles Like a Real Specialist"
 description: "Learn how to write SEO friendly articles that rank on Google and get cited by AI search tools, explained step by step for business owners."
@@ -7,7 +7,7 @@ image_width: 1200
 image_height: 630
 image_caption: "A practical, step by step guide to SEO article writing for business owners."
 date: 2026-09-09
-dateModified: 2026-09-09
+dateModified: 2026-12-28
 author: "F9XR Editorial Team"
 tags: [SEO Writing, Content Strategy, On Page SEO, AEO, Keyword Research, Blog Writing Tips, Search Intent, AI Search Optimization, Schema Markup, Small Business SEO]
 keywords: "how to write SEO articles, SEO friendly articles, SEO writing tips, content strategy, keyword research, search intent, on page SEO, AI search optimization, AEO, schema markup, small business SEO"
@@ -47,7 +47,6 @@ An SEO friendly article in 2026 typically has:
 * Internal and external links that add real value
 * Fast loading, mobile friendly presentation
 
-permalink: /2026/09/09/how-to-write-seo-friendly-articles.html
 ---
 
 ## Step by Step: How an SEO Specialist Actually Writes an Article
@@ -98,7 +97,7 @@ The articles that consistently perform well, both in traditional search and incr
 
 ### 7. Use Short Paragraphs and Scannable Formatting
 
-Long, dense blocks of text get skipped, both by human readers and by the tools summarizing your content for AI answers. Break your writing into short paragraphs, use bullet points for lists, and add tables when you're comparing options or presenting structured data.
+Long, dense blocks of text get skipped, both by human readers and by the tools summarizing your content for AI answers. Break your writing into short paragraphs, use bullet points for lists, and add tables when you're comparing options or presenting structured data. If you are unsure how long a page should be, our breakdown of [text-heavy pages and their SEO tradeoffs](https://f9xr.org/articles/2026/11/02/text-heavy-pages-seo-benefits-drawbacks.html) helps you decide when depth helps and when it buries the point.
 
 **Actionable tip:** If a paragraph runs more than four or five lines on a screen, look for a natural place to split it.
 
@@ -106,7 +105,7 @@ Long, dense blocks of text get skipped, both by human readers and by the tools s
 
 This is where a lot of AI assisted content falls flat if it's published without editing. Generic advice that could appear on any competitor's site doesn't build trust and doesn't stand out. A specific number from your own experience, a real client example, or a detail only someone who actually does this work would know changes an article from forgettable to genuinely useful.
 
-**Actionable tip:** Add at least one specific, real detail to every article, a number, a client story, a mistake you've personally seen happen, that couldn't have been written by someone with no direct experience in your field.
+**Actionable tip:** Add at least one specific, real detail to every article, a number, a client story, a mistake you've personally seen happen, that couldn't have been written by someone with no direct experience in your field. If you want to speed up drafting without publishing generic filler, our [one-hour AI blog workflow](https://f9xr.org/articles/2026/10/28/ai-seo-blogging-workflow-one-hour.html) shows how to keep a human editing pass in the loop.
 
 ### 9. Optimize Your Meta Title and Description
 
@@ -145,7 +144,6 @@ Schema markup helps both search engines and AI tools understand exactly what typ
 | Schema markup | FAQ or article schema added where relevant |
 | Length | Long enough to be thorough, not padded to hit a word count |
 
-permalink: /2026/09/09/how-to-write-seo-friendly-articles.html
 ---
 
 ## Common Mistakes That Hurt SEO Writing
@@ -171,7 +169,6 @@ We work with Chartered Accountants, Company Secretaries, Cost and Management Acc
 
 If you've been publishing content that isn't gaining traction, the issue is very often the structure, not the effort, and that's a fixable problem. You can talk through it with the [F9XR team](https://f9xr.org/pages/contact.html) to see where the gaps are.
 
-permalink: /2026/09/09/how-to-write-seo-friendly-articles.html
 ---
 
 ## Key Takeaways

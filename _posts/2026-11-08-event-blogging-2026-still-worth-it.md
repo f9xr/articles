@@ -7,6 +7,7 @@ image_width: 1200
 image_height: 630
 image_caption: "Seasonal demand repeats. The page that captures it should repeat too."
 date: 2026-11-08
+dateModified: 2026-11-08
 author: "F9XR Editorial Team"
 category: "Content Marketing, SEO, AEO"
 permalink: /2026/11/08/event-blogging-2026-still-worth-it.html

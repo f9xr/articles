@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Rank on AI Search: Key Strategies for Business Owners"
 description: "Learn the key strategies to rank on AI search engines like ChatGPT and Gemini, plus local SEO tactics to get your business recommended by AI."
@@ -6,7 +6,7 @@ image: "https://f9xr.org/articles/assets/post-images/key-strategies-to-rank-on-a
 image_width: 1200
 image_height: 630
 date: 2026-09-07
-dateModified: 2026-09-07
+dateModified: 2026-12-28
 author: "F9XR Editorial Team"
 youtube_id: "TrAVBTFiDQ0"
 tags: [AI Search Optimization, AEO, Generative Engine Optimization, Rank on ChatGPT, Local SEO, E-E-A-T, Digital Marketing Strategy, Content Marketing, Small Business SEO, AI Visibility]
@@ -83,7 +83,6 @@ Different AI models and search tools draw from different types of data. A short-
 
 <iframe width="100%" height="400" src="https://www.youtube.com/embed/TrAVBTFiDQ0?si=efo3hPFswO7D4dwQ" title="How to get recommended by ChatGPT and Gemini" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
 
-permalink: /2026/09/07/key-strategies-to-rank-on-ai.html
 ---
 
 ## How to Check Whether AI Already Recommends Your Business
@@ -112,7 +111,7 @@ A common failure mode is drifting details. A suite number drops off one listing,
 
 ### Identify Where AI Is Actually Pulling Its Data From
 
-Ask ChatGPT, Gemini, or Perplexity a question relevant to your industry and location, then pay attention to which sources or types of sites it references or seems to be pulling from. If AI keeps citing certain local directories, review sites, or niche blogs, that's a strong signal about where you need to be listed or mentioned.
+Ask ChatGPT, Gemini, or Perplexity a question relevant to your industry and location, then pay attention to which sources or types of sites it references or seems to be pulling from. If AI keeps citing certain local directories, review sites, or niche blogs, that's a strong signal about where you need to be listed or mentioned. New search providers are tightening their rules too: when [DeepSeek opened its search API](https://f9xr.org/articles/2026/10/21/deepseek-search-api-geo-manipulation.html), it said the engine filters SEO spam, GEO manipulation, and low-quality AIGC, which is a reminder to earn citations rather than try to game them.
 
 ### Build Your Own Website With Proper SEO
 

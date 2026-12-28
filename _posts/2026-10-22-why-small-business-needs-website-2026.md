@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Why Small Businesses Need a Website in 2026"
 description: "Why businesses need a website in 2026: local search and AI discovery numbers, what a site costs, and the nine pages to build. Start here."
@@ -6,6 +6,7 @@ image: "https://f9xr.org/articles/assets/post-images/why-small-business-needs-we
 image_width: 1200
 image_height: 630
 date: 2026-10-22
+dateModified: 2026-12-28
 author: "F9XR Editorial Team"
 tags: [Why businesses need a website, Small business website, Local SEO, Google Business Profile, Website design, Lead generation, Digital presence, Mobile first design, Website credibility, Small business growth]
 keywords: "why businesses need a website, small business website, local business website, do I need a website for my business, website for local business, business website importance, digital presence for local businesses, small business website cost, website vs social media for business"
@@ -63,7 +64,6 @@ Then there is the shift that makes this a 2026 story rather than a 2020 story.
 
 A quick test costs nothing. Search your business name, then search your main service plus your town. If you are not in either result set, fix that before spending anything on the site itself.
 
-permalink: /2026/10/22/why-small-business-needs-website-2026.html
 ---
 
 ## What a website does that a map listing cannot
@@ -118,7 +118,6 @@ The other losses are quieter. You cannot answer a pricing question without a cal
 
 Search your own business name as a stranger would. Whatever appears on that first screen is your shop window, and most people are judging it in a couple of seconds.
 
-permalink: /2026/10/22/why-small-business-needs-website-2026.html
 ---
 
 ## Why businesses need a website, not just a social media page
@@ -163,7 +162,6 @@ A site with no reviews, no case studies and no photographs of finished work asks
 
 Try this week: open your site on a mid-range Android phone using mobile data rather than wifi, and time how long the main content takes to appear.
 
-permalink: /2026/10/22/why-small-business-needs-website-2026.html
 ---
 
 ## What a website costs in 2026
@@ -204,7 +202,6 @@ Write down what the site would need to do for you, then price that scope rather 
 
 If you want to see where a customer would land, start with the [free digital presence check](https://f9xr.org/tools/digital-presence.html) and then work down the list. Tick off which of the nine you already have, and put the missing one first.
 
-permalink: /2026/10/22/why-small-business-needs-website-2026.html
 ---
 
 ## When to bring in a build partner instead of a template
@@ -227,7 +224,6 @@ Teams like F9XR build these sites day to day. A typical scope covers mobile-firs
 - Website links make up roughly 47% of the actions taken on a profile, ahead of direction requests and calls.
 - Budget $1,500 to $8,000 for a freelancer build and $6,000 to $35,000 for an agency, with 61% of buyers spending under $10,000.
 
-permalink: /2026/10/22/why-small-business-needs-website-2026.html
 ---
 
 ## Conclusion

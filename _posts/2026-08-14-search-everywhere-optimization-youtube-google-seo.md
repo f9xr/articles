@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Search Everywhere Optimization: YouTube's SEO Power"
 description: "Google now indexes video transcripts as search real estate. Learn how Search Everywhere Optimization turns your YouTube channel into a Google ranking asset."
@@ -7,7 +7,7 @@ image_width: 1200
 image_height: 630
 image_credit: "Photo by <a href=\"https://unsplash.com/@ilyapavlov?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText\" target=\"_blank\" rel=\"noopener noreferrer\">Ilya Pavlov</a> on <a href=\"https://unsplash.com/photos/OqtafYT5kTw?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
 date: 2026-08-14
-dateModified: 2026-08-14
+dateModified: 2026-12-28
 author: "F9XR Editorial Team"
 tags: [Search Everywhere Optimization, Local SEO, AI search visibility, Google News, AEO, Small Business Tech]
 keywords: "Search Everywhere Optimization, YouTube SEO, video SEO strategy, local SEO 2026, AI search optimization, Google video carousel, AEO answer engine optimization, video transcript SEO, multi-platform SEO, small business digital marketing"
@@ -44,6 +44,7 @@ That network includes platforms most small businesses still treat as social medi
 - YouTube, the second largest search engine in the world.
 - TikTok and Instagram, where a growing share of younger customers search first (covered in our [guide to ranking on TikTok and Instagram](https://f9xr.org/articles/2026/08/14/tiktok-instagram-search-optimization-guide.html){:target="_blank" rel="noopener noreferrer"}).
 - Amazon, where product searches happen directly on the platform.
+- Discord, where public [Discoverable Servers are becoming searchable web pages](https://f9xr.org/articles/2026/11/01/discord-discoverable-servers-google-search-business-guide.html) on Google.
 - AI search engines like ChatGPT, Gemini, and Perplexity, which answer questions instead of returning links.
 
 A business that optimizes for all of these shows up in more places than a business that optimizes only for Google. And because most competitors still haven't realized the search world changed, the businesses that act now get visibility while the effort is still cheap.

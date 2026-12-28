@@ -7,6 +7,7 @@ image_width: 1200
 image_height: 630
 image_caption: "Google Deep Review checks long documents for weak arguments and logical gaps."
 date: 2026-11-21
+dateModified: 2026-11-21
 author: "Masna Sudhir"
 category: "AI Search News"
 permalink: /2026/11/21/what-is-google-deep-review-guide.html

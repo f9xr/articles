@@ -8,6 +8,7 @@ image_height: 630
 image_caption: "Chrome 158 changed how XML sitemaps look in the browser, but not how search engines read them."
 image_alt: "Chrome browser showing raw XML code from a sitemap after the Chrome 158 XSLT removal"
 date: 2026-11-21
+dateModified: 2026-11-21
 author: "F9XR Editorial Team"
 category: "Technical SEO, WordPress, Browser Updates"
 permalink: /2026/11/21/chrome-158-dropped-xslt-sitemap-business-owners.html

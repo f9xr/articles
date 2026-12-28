@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Get Found by AI Shopping Agents: A 2026 Guide"
 description: "Learn how to make your products visible to AI shopping agents on ChatGPT, Gemini and Perplexity with feeds, schema, policies and a simple checklist."
@@ -7,7 +7,7 @@ image_width: 1200
 image_height: 630
 image_caption: "AI shopping agents read structured product data, not blue links. Clean feeds, schema and clear policies are what get a product shortlisted."
 date: 2026-10-16
-dateModified: 2026-10-16
+dateModified: 2026-12-28
 author: "F9XR Editorial Team"
 tags: [AI shopping agents, Agentic commerce, Answer engine optimization, Google Merchant Center, Universal Commerce Protocol, Product schema markup, ChatGPT shopping, Google AI Mode, Local SEO, Ecommerce SEO]
 keywords: "AI shopping agents, agentic commerce, AI product discovery, Google Merchant Center, Universal Commerce Protocol, Agentic Commerce Protocol, product schema, AI Mode shopping, answer engine optimization"
@@ -48,7 +48,6 @@ You will meet them in a few forms:
 
 The word that matters here is *agentic*. Traditional search shows options and waits for a human to choose. Agentic commerce lets software narrow the options, and sometimes complete the purchase, with the human approving the final step.
 
-permalink: /2026/10/16/get-found-by-ai-shopping-agents-guide.html
 ---
 
 ## Why This Matters for Your Business Right Now
@@ -97,7 +96,6 @@ Shipping times, returns, warranty, contact details and a real About page help ag
 
 If an agent cannot crawl your page, render your content or reach your feed, you do not exist to it. This is the part many small sites get wrong by accident.
 
-permalink: /2026/10/16/get-found-by-ai-shopping-agents-guide.html
 ---
 
 ## Step-by-Step: How to Let AI Shopping Agents Find Your Product
@@ -281,7 +279,6 @@ After a focused 30 day clean up, the owner:
 
 Nothing here is exotic. Yet the store now gives an AI agent everything it needs to answer "slim full-grain leather wallet with RFID protection, ships to India in a week." That is the difference between being skipped and being shortlisted.
 
-permalink: /2026/10/16/get-found-by-ai-shopping-agents-guide.html
 ---
 
 ## Common Mistakes to Avoid
@@ -305,7 +302,6 @@ permalink: /2026/10/16/get-found-by-ai-shopping-agents-guide.html
 | 3 | Technical | Add Product and LocalBusiness schema, set up or fix Merchant Center, update sitemap |
 | 4 | Trust and testing | Launch review requests, add Q&A blocks, publish policy pages, re-run prompt tests |
 
-permalink: /2026/10/16/get-found-by-ai-shopping-agents-guide.html
 ---
 
 ## How F9XR Team Can Help You
@@ -337,7 +333,6 @@ If you are curious where you stand, start with our free guide on [steps to make 
 - Test monthly by asking AI tools real buying questions and tracking referrals.
 - Standards are still changing, so build a solid data foundation instead of betting on one button or protocol.
 
-permalink: /2026/10/16/get-found-by-ai-shopping-agents-guide.html
 ---
 
 ## Conclusion

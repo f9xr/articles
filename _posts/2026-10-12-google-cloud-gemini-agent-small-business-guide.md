@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Google's Gemini Agent Wants a Job at Your Business"
 description: "Google Cloud just launched the Gemini agent. See what it does, how coworker agents work, what it means for small businesses, and how to prepare."
@@ -6,7 +6,7 @@ image: "https://f9xr.org/articles/assets/post-images/google-cloud-gemini-agent-s
 image_width: 1200
 image_height: 630
 date: 2026-10-12
-dateModified: 2026-10-12
+dateModified: 2026-12-28
 author: "Masna Sudhir"
 tags: [Google Cloud Gemini Agent, Google Cloud, Gemini Agent, Gemini Enterprise, Google Workspace, AI Agents, Agentic AI, Small Business AI, AI Search Optimization, Local SEO]
 keywords: "Google Cloud Gemini agent, Gemini agent for work, Gemini coworker agents, Gemini Enterprise, Google Workspace AI agent, AI agents for small business"
@@ -82,7 +82,6 @@ The table is the short version. Each row gets more detail below, in the order th
 
 <iframe width="100%" height="400" src="https://www.youtube.com/embed/ZoZlcmQG8SE" title="Gemini at Work 2026 keynote recap" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
 
-permalink: /2026/10/12/google-cloud-gemini-agent-small-business-guide.html
 ---
 
 ## How the Google Cloud Gemini Agent Works
@@ -129,7 +128,6 @@ That last step is the one that matters. The agent moved a repetitive task from r
 
 How to look at this in your own data: pick one workflow you repeat every week, write down the minutes it takes, and ask whether an agent could do the mechanical part while a person keeps the judgment call. If the answer is yes, that workflow is your pilot candidate. If the answer is no, you have just saved yourself a project.
 
-permalink: /2026/10/12/google-cloud-gemini-agent-small-business-guide.html
 ---
 
 ## Gemini Agent vs OpenAI Dots and Meta Muse
@@ -163,7 +161,6 @@ Here is what it looks like by business type.
 
 If you want a wider view of where this is already working, our guide to [real-world generative AI use cases on Google Cloud in 2026](https://f9xr.org/articles/2026/09/06/real-world-gen-ai-use-cases-google-cloud-2026.html) covers companies at several stages.
 
-permalink: /2026/10/12/google-cloud-gemini-agent-small-business-guide.html
 ---
 
 ## What We Still Do Not Know
@@ -193,7 +190,6 @@ You do not need the agent to start getting ready. These steps pay off either way
 
 Step three is the one most teams skip, and it is the one that prevents the worst outcomes. Access rules are cheaper to set before an agent exists than after it has already been given the keys.
 
-permalink: /2026/10/12/google-cloud-gemini-agent-small-business-guide.html
 ---
 
 ## What the Gemini Agent Means for Your Website and AI Search
@@ -222,7 +218,6 @@ Agents depend on a foundation: a website and online presence that is accurate, f
 
 You can [reach the F9XR Team here](https://f9xr.org/pages/contact.html) if you want help getting your digital presence ready for how AI-driven search finds and cites businesses.
 
-permalink: /2026/10/12/google-cloud-gemini-agent-small-business-guide.html
 ---
 
 ## Key Takeaways

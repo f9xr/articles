@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "GoatCounter Guide: Simple Privacy Analytics Setup"
 description: "New to GoatCounter? Learn what it is, how it works, and how to set it up on your website in minutes, no cookies, no complexity."
@@ -6,7 +6,7 @@ image: "https://f9xr.org/articles/assets/post-images/goatcounter-guide-what-it-i
 image_width: 1200
 image_height: 630
 date: 2026-08-29
-dateModified: 2026-08-29
+dateModified: 2026-12-28
 author: "Ankush Santra"
 author_key: "Ankush Santra"
 youtube_id: "qKSqTPY-qV8"
@@ -171,7 +171,6 @@ WATCH: Web Analytics Without the Creepy Tracking With GoatCounter!
   <iframe src="https://www.youtube.com/embed/qKSqTPY-qV8?si=aNY7cRtFnovQ90N4" title="Web Analytics Without the Creepy Tracking With GoatCounter!" style="position:absolute; top:0; left:0; width:100%; height:100%; border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
 </div>
 
-permalink: /2026/08/29/goatcounter-guide-what-it-is-how-to-set-it-up.html
 ---
 
 ## Key Takeaways
@@ -200,7 +199,6 @@ Setting up analytics is one piece of a bigger puzzle. Knowing your traffic numbe
 * **Local SEO** so the traffic showing up in your analytics dashboard keeps growing month over month.
 * **Digital presence strategy** that ties analytics, search visibility, and site performance into one clear plan.
 
-permalink: /2026/08/29/goatcounter-guide-what-it-is-how-to-set-it-up.html
 ---
 
 *Produced using AI-assisted research and drafting workflows, then reviewed and edited by the F9XR editorial team. See our [Editorial Policy](https://f9xr.org/articles/press/editorial-policy.html) for how we create and verify content.*

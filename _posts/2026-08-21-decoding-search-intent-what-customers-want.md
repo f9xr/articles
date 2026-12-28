@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Decoding Search Intent: What Customers Really Want"
 description: "Learn the search intent categories, informational, navigational, commercial, transactional, and new AI intent types, to give customers what they want."
@@ -6,7 +6,7 @@ image: "https://f9xr.org/articles/assets/post-images/decoding-search-intent-what
 image_width: 1200
 image_height: 630
 date: 2026-08-21
-dateModified: 2026-08-21
+dateModified: 2026-12-28
 author: "F9XR Editorial Team"
 tags: [Search Intent, Search Console, Local SEO, AI in Business, Content Marketing, GEO]
 keywords: "search intent types, informational search intent, transactional intent SEO, commercial investigation keywords, local search intent, AI search intent"
@@ -60,7 +60,6 @@ Around 16% of searches show clear transactional intent, "buy running shoes onlin
 
 **What this means for your content:** Minimize friction. Clear pricing, an obvious call to action, and a fast, simple path to completing the action, a purchase, a booking, a form submission, matter far more here than persuasive copy or lengthy explanation.
 
-permalink: /2026/08/21/decoding-search-intent-what-customers-want.html
 ---
 
 ## Local Search Intent: A Blend Worth Calling Out Separately
@@ -79,7 +78,6 @@ For local and service based businesses, there's a fifth, practically important c
 | Transactional | ~16% | "book a dentist appointment near me" | To complete an action quickly | Clear pricing, simple forms, obvious calls to action |
 | Local | Blended across categories | "plumber near me" | Urgent help from someone nearby | Google Business Profile, location pages, click to call |
 
-permalink: /2026/08/21/decoding-search-intent-what-customers-want.html
 ---
 
 ## The New Frontier: How AI Search Is Adding New Intent Types
@@ -120,7 +118,6 @@ Plenty of keywords carry signals from more than one intent category at once. A s
 
 Beyond traditional SERP analysis, ask ChatGPT, Perplexity, and Gemini the kinds of open ended, conversational questions a real customer might ask about your industry. This reveals whether your content is structured well enough to be pulled into an AI generated answer, a signal traditional keyword tools don't capture at all.
 
-permalink: /2026/08/21/decoding-search-intent-what-customers-want.html
 ---
 
 ## Practical Tips for Matching Content to Intent
@@ -139,7 +136,6 @@ Figuring out what your customers actually want, then building content and page s
 
 F9XR Team builds this kind of intent focused strategy directly into its [website development](https://f9xr.org/pages/services.html){:target="_blank" rel="noopener noreferrer"}, website redesign, and local SEO work, structuring pages around what searchers are actually trying to accomplish, whether that's learning, comparing, or acting, so a business's website meets customers exactly where they are in their decision, instead of showing every visitor the same generic pitch.
 
-permalink: /2026/08/21/decoding-search-intent-what-customers-want.html
 ---
 
 ## Key Takeaways

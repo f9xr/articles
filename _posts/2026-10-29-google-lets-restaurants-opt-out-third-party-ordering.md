@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Google Hands Restaurants the Off Switch for Ordering Apps"
 description: "Google now lets restaurant owners turn off third-party ordering providers from their Business Profile. Here is how it works and what to check first."
@@ -6,6 +6,7 @@ image: "https://f9xr.org/articles/assets/post-images/google-lets-restaurants-opt
 image_width: 1200
 image_height: 630
 date: 2026-10-29
+dateModified: 2026-10-29
 author: "F9XR Editorial Team"
 tags: ["Google Business Profile", "restaurant SEO", "third-party ordering", "online food ordering", "local SEO", "Google Maps", "direct ordering", "restaurant marketing", "local business SEO", "Google Search news"]
 keywords: "Google Business Profile ordering providers, restaurants opt out third-party ordering Google, Food ordering Google Business Profile, remove DoorDash from Google Business Profile, Uber Eats link Google Maps, Manage provider, pickup and delivery links, Order online button, direct online ordering, restaurant local SEO, preferred ordering provider"

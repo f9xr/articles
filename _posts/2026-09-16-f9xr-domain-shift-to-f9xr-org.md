@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "F9XR Moves to f9xr.org: New Domain Live Now"
 description: "F9XR Team shifts from f9xr.github.io to f9xr.org for faster loading, better branding, and stronger SEO. Update your bookmarks and links today."
@@ -6,7 +6,7 @@ image: "https://f9xr.org/articles/assets/post-images/f9xr-domain-shift-to-f9xr-o
 image_width: 1200
 image_height: 630
 date: 2026-09-16
-dateModified: 2026-09-16
+dateModified: 2026-12-28
 author: "Mohammed Ahetasham Uddin"
 author_key: "Mohammed Ahetasham Uddin"
 tags: [domain migration, custom domain, website redesign, local SEO, digital presence, F9XR Team, brand trust, site performance, SEO best practices, business website tips]
@@ -46,7 +46,6 @@ Over time, the limitations became clear:
 
 Moving to f9xr.org gives us full control. It lets us present a cleaner brand, improve load times, and prepare the site for stronger visibility in Google, ChatGPT, Gemini, Claude, Perplexity, and other answer engines.
 
-permalink: /2026/09/16/f9xr-domain-shift-to-f9xr-org.html
 ---
 
 ## What Changes for You
@@ -81,7 +80,6 @@ For local businesses and startups, this same principle applies. Owning your doma
 
 If you are new to domain strategy, our [complete guide to buying a domain name for your business](https://f9xr.org/articles/2026/08/29/buying-domain-name-for-business-guide.html) walks through the decision process step by step. And if you want to understand why domain signals matter to AI answer engines specifically, our post on [increasing your website trust score](https://f9xr.org/articles/2026/08/15/how-to-increase-website-trust-score.html) covers the technical foundations.
 
-permalink: /2026/09/16/f9xr-domain-shift-to-f9xr-org.html
 ---
 
 ## Practical Steps for Your Own Domain Migration
@@ -109,7 +107,6 @@ A monthly review catches problems early. If you want a standing process for this
 - Businesses that own their domain have more flexibility for email, analytics, and growth tools.
 - F9XR Team now operates fully from f9xr.org with the same focus on practical digital results.
 
-permalink: /2026/09/16/f9xr-domain-shift-to-f9xr-org.html
 ---
 
 ## Conclusion

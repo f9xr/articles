@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Google Analytics App Conversions Go Cross-Channel"
 description: "Google Analytics now includes app conversions in cross-channel reports. See what changed, what still excludes apps, and how to set it up for your business."
@@ -6,7 +6,7 @@ image: "https://f9xr.org/articles/assets/post-images/google-analytics-app-conver
 image_width: 1200
 image_height: 630
 date: 2026-09-30
-dateModified: 2026-09-30
+dateModified: 2026-12-28
 author: "Mohammed Ahetasham Uddin"
 tags: [Google Analytics app conversions, GA4, app conversions, cross-channel reporting, attribution models, Google Ads, conversion tracking, Analytics news, small business marketing, local SEO]
 keywords: "Google Analytics app conversions, cross-channel conversion reports, GA4 attribution, app conversion tracking, conversion performance report, attribution models report, Google Ads app conversions, key events vs conversions, cross-channel budgeting, Analytics Data API"
@@ -66,7 +66,6 @@ Google's commitment to this was public months earlier. Steve Ganem, Director of 
 
 Read that sentence as a sequence of steps rather than a single switch. Budgeting came first, then web conversions, then the API, and now apps. Web-only coverage in the budgeting tools is a leftover from that order, not an oversight.
 
-permalink: /2026/09/30/google-analytics-app-conversions-cross-channel-reports.html
 ---
 
 ## What Google Analytics App Conversions Actually Change for You
@@ -118,7 +117,6 @@ So even the web-only forecasting tools have a data maturity requirement. If your
 
 There is a wider limitation too. Google's cross-channel conversion reporting guidance notes that where a report does not support certain data, including app conversions and the Search Ads 360, Display & Video 360, and Campaign Manager 360 dimensions, you continue using key events. Those adjacent reports have not caught up.
 
-permalink: /2026/09/30/google-analytics-app-conversions-cross-channel-reports.html
 ---
 
 ## Conversions vs Key Events: Where the Gap Is
@@ -156,7 +154,6 @@ No large team required. Work through these in order.
 
 **7. Keep your key events intact.** Do not delete them. Reports that still rely on key events need them, and they remain the source for building conversions.
 
-permalink: /2026/09/30/google-analytics-app-conversions-cross-channel-reports.html
 ---
 
 ## What This Means If You Are a Small or Local Business
@@ -187,7 +184,6 @@ Not every business has an app, and that is fine. Position matters more than size
 
 **5. Not documenting your conversion setup.** Write down which events count and why. Six months from now, the person deciding whether to cut a channel will not remember, and neither will you.
 
-permalink: /2026/09/30/google-analytics-app-conversions-cross-channel-reports.html
 ---
 
 ## Key Takeaways

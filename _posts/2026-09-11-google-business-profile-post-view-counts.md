@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Google Business Profile Posts Now Show View Counts"
 description: "Google Business Profile posts now show view counts globally. Learn what this means and how local businesses can use it to improve their strategy."
@@ -6,7 +6,7 @@ image: "https://f9xr.org/articles/assets/post-images/google-business-profile-pos
 image_width: 1200
 image_height: 630
 date: 2026-09-11
-dateModified: 2026-09-11
+dateModified: 2026-12-28
 author: "Mohammed Ahetasham Uddin"
 tags: [Google Business Profile, Google Posts, Local SEO, Post View Counts, Google Maps Marketing, Local Business Tips, Business Profile Update, Google Small Business Bulletin, AEO, F9XR Team]
 keywords: "Google Business Profile post view counts, Google Posts Reporting, Local SEO, Google Maps Marketing, Google Posts analytics, Business Profile Performance API"
@@ -31,6 +31,8 @@ Ever posted an update, offer, or event on your Google Business Profile and wonde
 It sounds like a small dashboard tweak. It's actually the return of a metric businesses have been asking for since Google quietly removed it back in February 2023. Google called this "one of our most requested features yet" in its September Small Business Bulletin, and it's easy to see why. Posting content without knowing whether it lands is a bit like shouting into a room with the lights off.
 
 For local businesses, startups, and service providers who rely on Google Posts to share promotions, announcements, or events, this update finally gives you a real way to measure what's working and what's falling flat. Here's what's changing, how to use the new data, and how to turn view counts into a smarter local content strategy.
+
+Google has also been adding direct controls to the same dashboard. Restaurants can now [opt out of specific third-party ordering providers](https://f9xr.org/articles/2026/10/29/google-lets-restaurants-opt-out-third-party-ordering.html) they never signed up with, right from their Business Profile.
 
 ## What Exactly Is Rolling Out
 

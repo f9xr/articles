@@ -6,6 +6,7 @@ image: "https://f9xr.org/articles/assets/post-images/chatgpt-sites-parasite-seo-
 image_width: 1200
 image_height: 630
 date: 2026-11-12
+dateModified: 2026-11-12
 author: "F9XR Editorial Team"
 category: "SEO, AEO, Link Building"
 permalink: /2026/11/12/chatgpt-sites-parasite-seo-backlinks-guide.html

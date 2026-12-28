@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "SEO Codebase Auditor v5.2 & v5.3: Full Changes"
 description: "v5.2 adds YMYL auditing to the SEO Codebase Auditor skill; v5.3 adds spam-policy checks, AI crawler governance, and deeper local and international audits."
@@ -6,7 +6,7 @@ image: "https://f9xr.org/articles/assets/post-images/seo-codebase-auditor-v5-2-v
 image_width: 1200
 image_height: 630
 date: 2026-10-07
-dateModified: 2026-10-07
+dateModified: 2026-12-28
 author: "F9XR Editorial Team"
 tags: [SEO Codebase Auditor, v5.2, v5.3, YMYL audit, Google spam policies, AI crawler governance, international SEO, local SEO, Google Discover, merchant center]
 keywords: "seo codebase auditor, seo audit skill v5.3, ymyl audit seo, google spam policy checks, ai crawler governance, international seo audit, local seo audit, merchant center feed audit, google discover eligibility, people-first content"
@@ -76,7 +76,6 @@ Finally, the audit calibrates severity by harm tier: directly harmful, casually 
 
 Run it with: `@SKILL.md run a YMYL readiness audit`. Template count went from 22 to 23, and there is a copy-paste usage example in the "How a User Employs This Skill File" section. It also cross-references the existing YMYL bullet in Pillar 16, and cites our [what YMYL means in SEO](https://f9xr.org/articles/2026/09/14/what-is-ymyl-in-seo.html) guide in the report's Resources & References.
 
-permalink: /2026/10/07/seo-codebase-auditor-v5-2-v5-3-update-details.html
 ---
 
 ## v5.3: The Gap-Filling Batch
@@ -140,7 +139,6 @@ Template count went from 23 to 26, adding:
 
 The pillar count is still 24. New checks were folded into existing pillars rather than adding new ones, so any "24 SEO pillars" claim in the README and marketing copy stays accurate. Version History and CHANGELOG.md both carry the v5.2 and v5.3 entries, and the September 2026 spam update and Google's newer guidance shaped where the checks landed. See our [September 2026 spam update guide](https://f9xr.org/articles/2026/10/03/google-september-2026-spam-update-guide.html) and the [fact-check guidance update](https://f9xr.org/articles/2026/10/02/google-ai-content-guidance-fact-check-update.html) for the policy context.
 
-permalink: /2026/10/07/seo-codebase-auditor-v5-2-v5-3-update-details.html
 ---
 
 ## How to Use These Updates
@@ -168,7 +166,6 @@ For the commercial context, the skill ships inside our audit work on the [SEO Co
 - **Prompt templates grew 22 to 26** across v5.2 and v5.3, with ready-to-run commands for each new audit.
 - **Pillar count remains 24.** New checks were folded into existing pillars.
 
-permalink: /2026/10/07/seo-codebase-auditor-v5-2-v5-3-update-details.html
 ---
 
 ## Conclusion

@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "99 ChatGPT Prompt Shortcuts for Business Owners"
 description: "99 ChatGPT prompt shortcuts business owners can use instantly, no prompt engineering, just command plus subject. Copy, paste, done."
@@ -6,7 +6,7 @@ image: "https://f9xr.org/articles/assets/post-images/chatgpt-prompt-shortcuts-bu
 image_width: 1200
 image_height: 630
 date: 2026-08-25
-dateModified: 2026-08-25
+dateModified: 2026-12-28
 author: "Mohammed Ahetasham Uddin"
 tags: [AI Tools, AI in Business, Content Marketing, Small Business Tech, AI Marketing, Local SEO, AEO]
 keywords: "ChatGPT prompt shortcuts, ChatGPT prompts for business owners, ChatGPT prompts for marketing, AI prompts for small business, command plus subject prompting"
@@ -38,7 +38,6 @@ This approach works so well for busy business owners because modern versions of 
 
 Think of these prompts less like formal instructions and more like keyboard shortcuts. You wouldn't type out "please select all the text in this document" when you could just press Control plus A. These ChatGPT prompt shortcuts work the same way: short, memorable, and instantly useful.
 
-permalink: /2026/08/25/chatgpt-prompt-shortcuts-business-owners.html
 ---
 
 ## The 99 ChatGPT Prompt Shortcuts, Category by Category
@@ -224,7 +223,6 @@ Even a strong ChatGPT output benefits from a human review pass: adding your own 
 
 Keep a running list of the shortcuts you use most, whether that's a notes app, a pinned document, or a team wiki, so you're not hunting for the right phrasing every time you open ChatGPT.
 
-permalink: /2026/08/25/chatgpt-prompt-shortcuts-business-owners.html
 ---
 
 ## Common Mistakes Business Owners Make With ChatGPT Prompts
@@ -255,7 +253,6 @@ For startups, the marketing, sales, and business strategy sections offer a fast 
 
 In both cases, the value of these shortcuts comes down to removing the blank page problem. You get to a usable first draft faster and spend your limited time on the parts that need a human touch.
 
-permalink: /2026/08/25/chatgpt-prompt-shortcuts-business-owners.html
 ---
 
 ## Where Quick Prompts End and Strategy Takes Over
@@ -281,7 +278,6 @@ If you're using these shortcuts every week and keep running into the gap between
 * Local businesses will get the most immediate value from the Google Business Profile and local SEO focused shortcuts, while startups can lean on the marketing, sales, and strategy sections to move faster without a full team.
 * These shortcuts remove the blank page problem, not the need for strategy, editing, and human judgment, which is where quality still gets decided.
 
-permalink: /2026/08/25/chatgpt-prompt-shortcuts-business-owners.html
 ---
 
 ## Conclusion

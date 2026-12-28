@@ -8,6 +8,7 @@ image_height: 630
 image_alt: "Business owner reviewing a 90-day website revival checklist on a laptop"
 image_caption: "A dead site usually has a specific cause. Diagnose it before paying for a redesign."
 date: 2026-12-25
+dateModified: 2026-12-25
 author: "F9XR Editorial Team"
 permalink: /2026/12/25/revive-dead-website-90-day-plan.html
 tags: [Website Revival, Dead Website, Website Redesign, Technical SEO, Local SEO, Google Core Update, Website Traffic Recovery, Answer Engine Optimization, Small Business Website, Digital Presence]

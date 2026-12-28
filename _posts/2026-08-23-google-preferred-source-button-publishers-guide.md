@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Google's Preferred Source Button: A Publisher's Guide"
 description: "Google upgraded its Preferred Sources button in August 2026. Here's how it works, why it matters, and how to add it to your website."
@@ -7,7 +7,7 @@ image_width: 1200
 image_height: 630
 image_caption: "Google's Preferred Sources button now works as an embeddable widget on publisher websites. Image: Google"
 date: 2026-08-23
-dateModified: 2026-08-23
+dateModified: 2026-12-28
 author: "Mohammed Ahetasham Uddin"
 tags: [Google Preferred Sources, AI Overviews, Digital PR, AI search visibility, Content Marketing, Google Discover, Google News, SEO Metrics, AEO]
 keywords: "google preferred sources button, preferred source button embed, google preferred sources for publishers, ai overviews citations, ai mode visibility, google search personalization, publisher seo 2026"
@@ -79,7 +79,6 @@ In Google's own words from the [announcement](https://blog.google/products-and-p
 | Where it influences results | Top Stories, AI Overviews, AI Mode, Discover, Google News |
 | Click-through impact (per Google) | Users twice as likely to click a preferred source |
 
-permalink: /2026/08/23/google-preferred-source-button-publishers-guide.html
 ---
 
 ## Why Google Built This: The AI Traffic Problem
@@ -121,7 +120,6 @@ This works across several Google surfaces at once:
 
 The reader keeps full control throughout. They can add or remove preferred sources at any time through [Google's source preferences page](https://support.google.com/websearch/answer/16379181){:target="_blank" rel="noopener noreferrer"}, and the whole system is opt-in, based on explicit reader action rather than automatic tracking.
 
-permalink: /2026/08/23/google-preferred-source-button-publishers-guide.html
 ---
 
 ## How to Add the Preferred Source Button to Your Website
@@ -171,7 +169,6 @@ Honest assessment time. There are good reasons to implement this, and reasonable
 * **It won't fully solve declining AI-driven traffic.** Even Google's own framing treats this as one tool among several, not a fix for the broader referral decline publishers are experiencing.
 * **Reader adoption requires active promotion.** The button does nothing on its own. Without promotion, most of your audience will never notice it exists.
 
-permalink: /2026/08/23/google-preferred-source-button-publishers-guide.html
 ---
 
 ## What This Means for Local Businesses and Startups
@@ -198,7 +195,6 @@ The [F9XR Team](https://f9xr.org/pages/services.html){:target="_blank" rel="noop
 
 If you're unsure whether the Preferred Sources button fits your specific business, or how to pair it with your broader content strategy, that's a practical question to work through together.
 
-permalink: /2026/08/23/google-preferred-source-button-publishers-guide.html
 ---
 
 ## Key Takeaways

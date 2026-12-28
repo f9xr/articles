@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "WordPress Updates: New Core Security Initiative"
 description: "WordPress launched a Core Security Initiative as AI-driven bug reports surged past 700 a month. Here's what changed and what site owners should do."
@@ -6,7 +6,7 @@ image: "https://f9xr.org/articles/assets/post-images/wordpress-updates-core-secu
 image_width: 1200
 image_height: 630
 date: 2026-09-04
-dateModified: 2026-09-04
+dateModified: 2026-12-28
 author: "F9XR Editorial Team"
 tags: [WordPress Security, WordPress Updates, Core Security Initiative, Vulnerability Disclosure Program, AI Cybersecurity, Website Security, WordPress Core, HackerOne, CMS Security 2026, Website Maintenance 2026]
 keywords: "WordPress security, Core Security Initiative, WordPress updates, vulnerability disclosure, AI cybersecurity, HackerOne, WordPress core security, website maintenance"
@@ -64,7 +64,6 @@ Blackbourn summed up the shift plainly: "We're well into an entirely new era of 
 | Structure | Three pillars, referred to as "ABC" |
 | Recent security releases | 7.0.2 (July 17), 7.0.3 (August 6), 7.0.4 (a week later), three releases in four weeks |
 
-permalink: /2026/09/04/wordpress-updates-core-security-initiative.html
 ---
 
 ## The Three Pillars: Breaking Down "ABC"
@@ -105,7 +104,6 @@ This pressure led directly to a concrete policy change. After the August report 
 
 For anyone actually submitting a report to WordPress core's vulnerability disclosure program, the practical guidance now is stricter than before. Submissions are expected to include a clear description of the vulnerability classification, such as authenticated stored cross-site scripting, server-side request forgery, or a logic flaw, step-by-step proof-of-concept replication steps including explicit technical detail where applicable, the specific core file locations, functions, or REST API routes involved, and an accurate CVSS severity assessment grounded in practical exploitability rather than theoretical worst-case scenarios. The program remains open to legitimate reports through the official channel at [hackerone.com/wordpress](https://www.hackerone.com/wordpress){:target="_blank" rel="noopener noreferrer"}, but low-quality, low-severity submissions are facing a higher bar than before.
 
-permalink: /2026/09/04/wordpress-updates-core-security-initiative.html
 ---
 
 ## Recent WordPress Security Releases: A Sign of the Pace Shift
@@ -138,7 +136,6 @@ This distinction matters a lot practically. Independent security research has re
 
 There's also a regulatory dimension business owners with EU customers should be aware of. Under the EU's Cyber Resilience Act, commercial WordPress plugin vendors are increasingly required to establish formal vulnerability disclosure programs of their own to legally distribute software to European users. Many smaller plugin developers may not currently have the internal resources to manage a high volume of incoming security reports well, which could create real friction between when a vulnerability gets identified and when a genuine patch becomes available.
 
-permalink: /2026/09/04/wordpress-updates-core-security-initiative.html
 ---
 
 ## Practical Steps to Protect Your WordPress Site Right Now
@@ -147,7 +144,7 @@ permalink: /2026/09/04/wordpress-updates-core-security-initiative.html
 Given how fast the disclosure-to-exploitation window has compressed, don't delay applying WordPress core security updates. Consider enabling automatic updates for security releases specifically if you aren't already.
 
 ### 2. Don't Rely on Plugin Updates Alone
-Since a meaningful share of plugin vulnerabilities go unpatched for extended periods, or indefinitely, actively audit which plugins you're running, remove anything unused or unmaintained, and prioritize plugins from developers with a demonstrated track record of fast, responsible patching.
+Since a meaningful share of plugin vulnerabilities go unpatched for extended periods, or indefinitely, actively audit which plugins you're running, remove anything unused or unmaintained, and prioritize plugins from developers with a demonstrated track record of fast, responsible patching. Keeping plugins current is part of that routine, since regular releases add useful features as well as fixes. Our breakdown of the [Jetpack 16.3 update](https://f9xr.org/articles/2026/10/11/jetpack-16-3-update-whats-new.html) covers what changed in one of the most widely installed WordPress plugins.
 
 ### 3. Get Visibility Into What's Actually Running on Your Site
 Full awareness of every plugin, theme, and custom component running on your site, not just what's installed through the admin panel but anything added through custom development too, is genuinely foundational to managing risk properly in 2026's faster-moving threat landscape. A thorough [website security audit](https://f9xr.org/services/we-do-for-you.html) can surface exactly these blind spots.
@@ -171,7 +168,6 @@ The F9XR Team helps business owners, startups, and local businesses keep their W
 
 If you're not confident your WordPress site's plugin and theme layer is being managed with the same rigor WordPress core itself is now getting, that's exactly the kind of audit worth running.
 
-permalink: /2026/09/04/wordpress-updates-core-security-initiative.html
 ---
 
 ## Key Takeaways
@@ -191,7 +187,6 @@ WordPress's Core Security Initiative is a genuinely necessary response to a real
 
 If you want a genuinely thorough look at your WordPress site's full security posture, not just core updates but everything running alongside it, the F9XR Team works with business owners on exactly this kind of [website development](https://f9xr.org/pages/services.html), [website redesign](https://f9xr.org/pages/portfolio.html), and ongoing digital presence management.
 
-permalink: /2026/09/04/wordpress-updates-core-security-initiative.html
 ---
 
 *Produced using AI-assisted research and drafting workflows, then reviewed and edited by the F9XR editorial team. See our [Editorial Policy](https://f9xr.org/articles/press/editorial-policy.html) for how we create and verify content.*

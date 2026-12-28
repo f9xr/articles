@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Google's September 2026 Spam Update: Don't Panic, Do This"
 description: "Google's September 2026 spam update started September 24. Learn what it means, how to check your traffic, and the safe steps to protect your site."
@@ -6,7 +6,7 @@ image: "https://f9xr.org/articles/assets/post-images/google-september-2026-spam-
 image_width: 1200
 image_height: 630
 date: 2026-10-03
-dateModified: 2026-10-03
+dateModified: 2026-12-28
 author: "F9XR Editorial Team"
 tags: [Google Spam Update, September 2026 Spam Update, Google Algorithm Update, Spam Policies, Scaled Content Abuse, Doorway Pages, Site Reputation Abuse, SEO Recovery, Search Console, Local SEO]
 keywords: "google september 2026 spam update, google spam update recovery, scaled content abuse, doorway pages, site reputation abuse, expired domain abuse, google spam policies, search console, ranking drop"
@@ -37,7 +37,7 @@ In this guide, we explain what Google has actually confirmed, what it has not sa
 
 ## Google's September 2026 Spam Update: The Confirmed Facts
 
-Here is what Google's own Search Status Dashboard and trustworthy industry coverage agree on.
+Here is what [Google's own Search Status Dashboard](https://status.search.google.com/){:target="_blank" rel="noopener noreferrer"} and trustworthy industry coverage agree on.
 
 | Question | Confirmed answer |
 |---|---|
@@ -62,7 +62,6 @@ The dashboard entry itself is only two sentences long. There is no blog post and
 
 Reporters also noted that it arrived 37 days after the August update started, which is the shortest gap between spam updates on Google's dashboard. In plain terms, Google is tuning its spam defenses more often. We covered the previous round in our [August 2026 spam update guide](https://f9xr.org/articles/2026/08/19/google-august-2026-spam-update.html).
 
-permalink: /2026/10/03/google-september-2026-spam-update-guide.html
 ---
 
 ## Spam Update vs Core Update: What Is the Difference?
@@ -76,7 +75,7 @@ Business owners often mix these up, so here is the simple version.
 | **Typical cause of a drop** | Something on your site resembles a policy violation | Competitors improved, or Google re-weighed signals |
 | **Penalty type** | Algorithmic, applied automatically | Algorithmic, applied automatically |
 
-A spam update is not a manual penalty. Nobody at Google reviewed your site and clicked a button. If your site follows Google's spam policies, this update should not have affected you in a harmful way, though normal ranking movement can still happen.
+A spam update is not a manual penalty. Nobody at Google reviewed your site and clicked a button. If your site follows [Google's spam policies](https://developers.google.com/search/docs/essentials/spam-policies){:target="_blank" rel="noopener noreferrer"}, this update should not have affected you in a harmful way, though normal ranking movement can still happen.
 
 ---
 
@@ -89,7 +88,6 @@ Because Google has not named a specific target, you will see some articles confi
 
 What we can say with confidence is this: **a spam update enforces Google's existing spam policies through its automated systems.** So the smartest way to prepare is to review those policies, not to guess at one hidden tactic.
 
-permalink: /2026/10/03/google-september-2026-spam-update-guide.html
 ---
 
 ## Google's Spam Policies in Plain English
@@ -144,7 +142,6 @@ A simple test: *If AI did not exist, would this page still deserve to exist?* If
 
 If your site already leans heavily on automated drafts, our guide on [how to de-AI-slop your website](https://f9xr.org/articles/2026/09/28/how-to-de-ai-slop-your-website.html) shows how to clean it up, and our explainer on [Google's SAFE AI slop detection system](https://f9xr.org/articles/2026/09/26/google-safe-ai-slop-detection-system.html) covers the wider context.
 
-permalink: /2026/10/03/google-september-2026-spam-update-guide.html
 ---
 
 ## Step 1: Do Not Panic During the Rollout
@@ -205,7 +202,6 @@ Look at which pages, queries, and countries lost traffic.
 
 Search your main keywords yourself. Does your page really answer what the person wants? Pages that miss intent can slide even without any spam. Our guide to [decoding search intent](https://f9xr.org/articles/2026/08/21/decoding-search-intent-what-customers-want.html) helps you check this properly.
 
-permalink: /2026/10/03/google-september-2026-spam-update-guide.html
 ---
 
 ## Step 3: Audit Your Site Against the Spam Policies
@@ -253,7 +249,6 @@ Spam updates reward honest, helpful sites over time. Strengthen the basics:
 
 Our [Google E-E-A-T checklist](https://f9xr.org/articles/2026/08/04/google-e-e-a-t-checklist-every-seo-should-bookmark.html) and our guide on [how to increase your website trust score](https://f9xr.org/articles/2026/08/15/how-to-increase-website-trust-score.html) walk through these in detail.
 
-permalink: /2026/10/03/google-september-2026-spam-update-guide.html
 ---
 
 ## Step 5: Be Patient With Recovery
@@ -274,7 +269,8 @@ Keep monitoring, keep your log updated, and avoid undoing good changes just beca
 | **Within 30 days** | Fix priority issues. Add real expertise and trust signals. Moderate user content |
 | **Ongoing** | Run monthly audits. Publish fewer, better pages. Keep AI as an assistant, not a factory |
 
-permalink: /2026/10/03/google-september-2026-spam-update-guide.html
+The rollout is now finished, and we covered the [completed September 2026 spam update and the checks to run afterward](https://f9xr.org/articles/2026/10/09/google-september-2026-spam-update-complete.html) once Google confirmed it was over.
+
 ---
 
 ## What Does This Mean for AI Search Engines Like ChatGPT, Gemini, Claude, and Perplexity?
@@ -296,7 +292,6 @@ Recovering from a spam related drop, or protecting yourself from one, is easier 
 
 If your traffic changed after September 24 and you would like a calm second opinion, [get in touch with the F9XR Team](https://f9xr.org/articles/press/contact.html).
 
-permalink: /2026/10/03/google-september-2026-spam-update-guide.html
 ---
 
 ## Key Takeaways

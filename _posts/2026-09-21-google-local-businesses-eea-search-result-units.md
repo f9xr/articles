@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Google EEA Search Units Now Include Local Businesses"
 description: "Google added local business queries to its new EEA search units. Here's what local businesses in Europe need to know and do next."
@@ -7,7 +7,7 @@ image_width: 1200
 image_height: 630
 image_credit: "Photo by <a href=\"https://unsplash.com/@harshitkatiyar?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText\" target=\"_blank\" rel=\"noopener noreferrer\">Harshit Katiyar</a> on <a href=\"https://unsplash.com/photos/people-browse-shops-on-a-street-at-night-KWHqWX485lk?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
 date: 2026-09-21
-dateModified: 2026-09-21
+dateModified: 2026-12-28
 author: "Mohammed Ahetasham Uddin"
 tags: [Google local search, EEA search results, Google aggregator unit, Google supplier unit, Local SEO Europe, Google Business Profile, Local business visibility, Google Search Central, Vertical Search Services, Local SEO strategy 2026]
 keywords: "Google local search, EEA search results, Google aggregator unit, Google supplier unit, Local SEO Europe, Google Business Profile, Local business visibility, Google Search Central, Vertical Search Services, Local SEO strategy 2026"
@@ -68,7 +68,6 @@ Google EEA local search update (September 2026)
 
 The two units are a package deal, which is the single most important thing to understand about them. That's why the aggregator side and the supplier side keep coming up together throughout this guide.
 
-permalink: /2026/09/21/google-local-businesses-eea-search-result-units.html
 ---
 
 ## What Actually Changed on September 18
@@ -105,7 +104,6 @@ Getting into the aggregator unit isn't automatic. A platform has to:
 
 For local business queries specifically, Google points aggregators to its [Local Point of Interest Feed documentation](https://developers.google.com/actions-center/verticals/lodging/reference/point-of-interest-feed){:target="_blank" rel="noopener noreferrer"} as the relevant data channel. So the platforms that feed this unit are expected to keep structured, up-to-date information flowing into Google, not just a one-time listing.
 
-permalink: /2026/09/21/google-local-businesses-eea-search-result-units.html
 ---
 
 ## How the Supplier Unit Works
@@ -134,7 +132,6 @@ Because the supplier unit leans on data Google already crawls, the structured da
 | **Query types covered** | Hotels, flights, trains/buses, products, and now local businesses | Same categories, shown alongside the aggregator unit |
 | **Region** | EEA only | EEA only |
 
-permalink: /2026/09/21/google-local-businesses-eea-search-result-units.html
 ---
 
 ## Why These EEA Search Units Matter for Local Businesses
@@ -179,7 +176,6 @@ If you have access to international visibility tools or a local SEO partner, che
 
 This is a documentation update, not a dramatic algorithm shake-up. But it does reflect a real shift in how Google structures local search results in the EEA, and local SEO strategies that account for it early will be better positioned as the rollout matures.
 
-permalink: /2026/09/21/google-local-businesses-eea-search-result-units.html
 ---
 
 ## Key Takeaways
@@ -197,7 +193,6 @@ permalink: /2026/09/21/google-local-businesses-eea-search-result-units.html
 
 Changes like this are exactly why local SEO can't be a one-time setup. It's an ongoing process of keeping your website, structured data, and business listings aligned with how search engines actually display local results, especially as Google keeps testing new formats across different regions. The **F9XR Team** helps local businesses and startups stay ahead of these shifts through hands-on local SEO management, technical website audits, and structured data implementation that keeps your business accurately represented no matter which unit, panel, or AI-generated summary Google decides to show. If you serve customers in the EEA or anywhere else, a proper local SEO foundation is what keeps you visible as these result formats continue to evolve. For businesses whose websites can't support clean structured data or clear NAP information yet, fixing the technical foundation, which we covered in our guide on [moving from a quick site build to a premium website](https://f9xr.org/articles/2026/08/12/vibe-coded-site-to-premium-website-tools.html), is usually the first and highest-impact step.
 
-permalink: /2026/09/21/google-local-businesses-eea-search-result-units.html
 ---
 
 ## Conclusion

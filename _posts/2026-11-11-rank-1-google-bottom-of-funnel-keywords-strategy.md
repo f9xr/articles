@@ -6,6 +6,7 @@ image: "https://f9xr.org/articles/assets/post-images/rank-1-google-bottom-of-fun
 image_width: 1200
 image_height: 630
 date: 2026-11-11
+dateModified: 2026-11-11
 author: "F9XR Editorial Team"
 category: "SEO, Content Marketing, Conversion"
 permalink: /2026/11/11/rank-1-google-bottom-of-funnel-keywords-strategy.html

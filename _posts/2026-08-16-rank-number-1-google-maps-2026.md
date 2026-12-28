@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Rank #1 on Google Maps: The 2026 Playbook"
 description: "Learn exactly how to rank number 1 on Google Maps in 2026, with real ranking factor data, a GBP checklist, and practical tips for local businesses."
@@ -6,7 +6,7 @@ image: "https://f9xr.org/articles/assets/post-images/rank-1st-on-google-maps.web
 image_width: 1536
 image_height: 1024
 date: 2026-08-16
-dateModified: 2026-08-16
+dateModified: 2026-12-28
 author: "F9XR Editorial Team"
 youtube_id: "WpCeu4ezaeI"
 tags: [Google Maps ranking, Google Business Profile, Local SEO, NAP consistency, AI Overviews]
@@ -143,6 +143,8 @@ Click through rate, click to call actions, and direction requests all feed into 
 This is worth calling out specifically for 2026: local business queries increasingly trigger [AI Overviews](https://search.google/ways-to-search/ai-overviews/){:target="_blank" rel="noopener noreferrer"} and AI generated answers, not just the traditional map pack. Recent research has identified new AI specific visibility factors layered on top of traditional local SEO, with an estimated review threshold of 150 or more reviews associated with a meaningfully higher chance of being cited in AI generated local recommendations.
 
 This doesn't replace traditional Google Maps optimization, it builds directly on top of it. The same signals, a complete profile, strong reviews, consistent NAP data, and genuine website relevance, are exactly what feed into how confidently AI systems recommend your business in a generated answer. Our [guide to making your business site visible to AI](https://f9xr.org/articles/2026/08/14/steps-make-business-site-visible-to-ai.html){:target="_blank" rel="noopener noreferrer"} walks through the site side of the same story.
+
+Google's Maps features are moving quickly in the same direction. Its [Ask Maps holiday update](https://f9xr.org/articles/2026/11/18/google-ask-maps-holiday-travel-appointments-local-business.html) added appointment finding, itineraries, and saved-list availability checks, all areas where accurate profile details decide whether a business gets surfaced.
 
 ## How F9XR Team Helps You Actually Rank #1
 
