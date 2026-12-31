@@ -6,7 +6,7 @@ image: "https://f9xr.org/articles/assets/post-images/buying-domain-name-for-busi
 image_width: 1200
 image_height: 630
 date: 2026-08-29
-dateModified: 2026-12-28
+dateModified: 2026-12-31
 author: "F9XR Editorial Team"
 tags: [Domain Names, Small Business Tech, Local SEO, Web Development, F9XR]
 keywords: "buying a domain name, domain name for business, how to choose a domain name, domain extension guide, startup branding, small business SEO, website setup checklist, domain history check, local SEO"
@@ -94,7 +94,7 @@ Once you settle on a name, do not just buy the one extension you plan to use. At
 - Check and reserve matching social handles on Instagram, X, LinkedIn, and TikTok before you announce publicly
 - Consider trademark availability. A domain being available does not mean the name is legally free to use commercially
 
-This is also where many businesses discover their ideal name is trademarked in their industry. That is far cheaper to find out now than after printing signage. You can run a quick check through the [USPTO trademark search](https://tmsearch.uspto.gov/search/search-information){:target="_blank" rel="noopener noreferrer"}.
+This is also where many businesses discover their ideal name is trademarked in their industry. That is far cheaper to find out now than after printing signage. You can run a quick check through the [USPTO trademark search](https://tmsearch.uspto.gov/search/search-information){:target="_blank" rel="noopener noreferrer"}. Name conflicts can also drag on for years. The [Nissan.com domain story](https://f9xr.org/articles/2026/12/30/nissan-com-domain-name-story.html) shows how a surname, a trademark and a 1994 registration turned into a long court fight.
 
 ---
 
